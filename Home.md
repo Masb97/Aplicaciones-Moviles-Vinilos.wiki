@@ -1,4 +1,8 @@
 Welcome to the Aplicaciones-Moviles-Vinilos wiki!
+### Reglas de trabajo del equipo
+[Reglas de trabajo](url)
+### Product backlog
+[Product backlog](url)
 ### Inception
 [Inception](url)
 ### Sprint 1
