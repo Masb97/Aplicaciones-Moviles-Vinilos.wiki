@@ -12,7 +12,7 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 ### Product backlog
 [Product backlog](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Product_Backlog)
 ### Inception
-[Inception](url)
+[Inception](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception)
 ### Sprint 1
 [Sprint 1](url)
 ### Sprint 2
