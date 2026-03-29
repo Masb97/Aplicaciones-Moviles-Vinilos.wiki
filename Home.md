@@ -8,7 +8,7 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 |Pedro Camargo|p.camargoj@uniandes.edu.co|Developer|
 |Santiago Aparicio|s.aparicio11@uniandes.edu.co|Developer|
 ### Reglas de trabajo del equipo
-[Reglas de trabajo](url)
+[Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
 ### Product backlog
 [Product backlog](url)
 ### Inception
