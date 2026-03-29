@@ -70,7 +70,3 @@ El equipo trabajará con una dinámica ligera basada en **Scrum** y apoyo visual
 4. **Entrega definitiva** con validación final del equipo frente a la rúbrica o instrucciones del curso.
 
 ---
-
-## 6. Nota final
-
-**Equipo de trabajo · Universidad de los Andes**
