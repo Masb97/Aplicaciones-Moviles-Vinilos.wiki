@@ -10,7 +10,7 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 ### Reglas de trabajo del equipo
 [Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
 ### Product backlog
-[Product backlog](url)
+[Product backlog](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Product_Backlog)
 ### Inception
 [Inception](url)
 ### Sprint 1
