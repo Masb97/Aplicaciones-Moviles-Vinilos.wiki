@@ -15,22 +15,6 @@ La wiki del proyecto contiene la descripción del backlog de producto, los punto
 | HU07 | Crear un álbum | 5 | - Crear la pantalla de creación de álbum.<br>- Diseñar e implementar el formulario de captura de datos.<br>- Identificar y validar los campos requeridos según el backend.<br>- Consumir el endpoint de creación de álbum.<br>- Mostrar mensaje de confirmación o error según el resultado.<br>- Limpiar el formulario o redirigir al usuario después de la creación. |
 | HU10 | Agregar artistas favoritos | 5 | - Definir la pantalla o sección donde se realizará la acción.<br>- Implementar el componente para marcar un artista como favorito.<br>- Consumir el servicio del backend para asociar artistas favoritos.<br>- Reflejar el cambio en la interfaz de usuario.<br>- Evitar duplicados si la lógica del backend lo requiere.<br>- Manejar errores de red o rechazo de la operación.<br>- Mostrar retroalimentación visual al usuario. |
 
-## Diseño UX/UI
-
-La wiki incluye los diseños de las pantallas y flujos de usuario. Estos diseños orientan la implementación visual y la navegación de la aplicación.
-
-[Link a figma con los diseños UX/UI](https://www.figma.com/design/dRnNe51XoIiQQdfoSYpAsg/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=0-1&t=KceeTQ0BjwyRchQk-1)
-
-### Pantallas contempladas
-- Catálogo de álbumes.
-- Detalle de álbum.
-- Listado de artistas.
-- Detalle de artista.
-- Listado de coleccionistas.
-- Detalle de coleccionista.
-- Creación de álbum.
-- Flujo para agregar artistas favoritos.
-
 ## Consideraciones técnicas
 
 - Desarrollo en **Kotlin**.
