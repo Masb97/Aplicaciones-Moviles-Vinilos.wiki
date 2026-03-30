@@ -20,6 +20,6 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 ### Planeación por iteración
 [Planeación por iteración]()
 ### Diseño UX/UI
-[Diseño UX/UI]()
+[Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Dise%C3%B1o-UX-UI)
 ### Contrato y reglas de equipo
 [Contrato y reglas de equipo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
