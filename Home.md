@@ -7,10 +7,6 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 |Manuel Alejandro Soler Barrera|m.solerb@uniandes.edu.co|Developer|
 |Pedro Camargo|p.camargoj@uniandes.edu.co|Developer|
 |Santiago Aparicio|s.aparicio11@uniandes.edu.co|Developer|
-### Reglas de trabajo del equipo
-[Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
-### Product backlog
-[Product backlog](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Product_Backlog)
 ### Inception
 [Inception](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception)
 ### Sprint 1
@@ -19,3 +15,11 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
 ### Sprint 3
 [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
+### Product backlog
+[Product backlog](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Product_Backlog)
+### Planeación por iteración
+[Planeación por iteración]()
+### Diseño UX/UI
+[Diseño UX/UI]()
+### Contrato y reglas de equipo
+[Contrato y reglas de equipo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
