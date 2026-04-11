@@ -4,16 +4,31 @@ La wiki del proyecto contiene la descripción del backlog de producto, los punto
 
 ## Historias de usuario y tareas
 
-| ID | Historia de usuario | Puntos de historia | Tareas |
-|----|---------------------|--------------------|--------|
-| HU01 | Consultar catálogo de álbumes | 3 | - Crear la pantalla de listado de álbumes.<br>- Consumir el endpoint del catálogo de álbumes.<br>- Mapear la respuesta del backend a los modelos de la aplicación.<br>- Mostrar nombre, artista, portada e información resumida de cada álbum.<br>- Implementar estado de carga mientras se consulta la información.<br>- Implementar manejo de errores de red o respuesta inválida.<br>- Habilitar la navegación hacia el detalle del álbum seleccionado. |
-| HU02 | Consultar la información detallada de un álbum | 5 | - Crear la pantalla de detalle de álbum.<br>- Recibir el identificador del álbum seleccionado.<br>- Consumir el endpoint de detalle de álbum.<br>- Mostrar nombre, artista, género, fecha, descripción y portada.<br>- Implementar estado de carga de la pantalla.<br>- Implementar manejo de errores cuando el servicio falle o no haya datos.<br>- Validar la navegación desde el catálogo hacia el detalle. |
-| HU03 | Consultar el listado de artistas | 3  | - Crear la pantalla de listado de artistas.<br>- Consumir el endpoint de consulta de artistas.<br>- Mapear la respuesta del backend a los modelos de artista.<br>- Mostrar información resumida de cada artista.<br>- Implementar estado de carga y estado vacío.<br>- Implementar manejo de errores de consumo del servicio.<br>- Habilitar navegación hacia el detalle del artista seleccionado. |
-| HU04 | Consultar la información detallada de un artista | 5  | - Crear la pantalla de detalle de artista.<br>- Recibir el identificador del artista seleccionado.<br>- Consumir el endpoint de detalle de artista.<br>- Mostrar información detallada del artista y datos asociados disponibles.<br>- Implementar estado de carga de la pantalla.<br>- Implementar manejo de errores de red o consulta.<br>- Validar la navegación desde el listado de artistas. |
-| HU05 | Consultar listado de coleccionistas | 3 | - Crear la pantalla de listado de coleccionistas.<br>- Consumir el endpoint de consulta de coleccionistas.<br>- Mapear la respuesta del backend a los modelos correspondientes.<br>- Mostrar información resumida de cada coleccionista.<br>- Implementar estado de carga y manejo de errores.<br>- Habilitar navegación hacia el detalle del coleccionista seleccionado. |
-| HU06 | Consultar la información detallada de coleccionista | 5 | - Crear la pantalla de detalle de coleccionista.<br>- Recibir el identificador del coleccionista seleccionado.<br>- Consumir el endpoint de detalle de coleccionista.<br>- Mostrar información completa y datos relacionados si están disponibles.<br>- Implementar estado de carga de la pantalla.<br>- Implementar manejo de errores cuando falle la consulta.<br>- Validar la navegación desde el listado hacia el detalle. |
-| HU07 | Crear un álbum | 5 | - Crear la pantalla de creación de álbum.<br>- Diseñar e implementar el formulario de captura de datos.<br>- Identificar y validar los campos requeridos según el backend.<br>- Consumir el endpoint de creación de álbum.<br>- Mostrar mensaje de confirmación o error según el resultado.<br>- Limpiar el formulario o redirigir al usuario después de la creación. |
-| HU10 | Agregar artistas favoritos | 5 | - Definir la pantalla o sección donde se realizará la acción.<br>- Implementar el componente para marcar un artista como favorito.<br>- Consumir el servicio del backend para asociar artistas favoritos.<br>- Reflejar el cambio en la interfaz de usuario.<br>- Evitar duplicados si la lógica del backend lo requiere.<br>- Manejar errores de red o rechazo de la operación.<br>- Mostrar retroalimentación visual al usuario. |
+| ID | Historia de usuario | Puntos | Tareas | Mockup |
+|----|---------------------|:------:|--------|:------:|
+| **HU01** | Consultar catálogo de álbumes | 3 | - Crear pantalla de listado.<br>- Consumir endpoint de catálogo.<br>- Mostrar nombre, artista y portada.<br>- Implementar estados de carga/error.<br>- Navegación al detalle. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/43c09a2b-d78f-4f18-be2b-85442fbc1a3f" /> |
+| **HU02** | Detalle de un álbum | 5 | - Crear pantalla de detalle.<br>- Consumir endpoint de detalle.<br>- Mostrar género, fecha y descripción.<br>- Validar navegación desde catálogo. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/08064685-3684-48f7-b903-f41a7d6ace71" /> |
+| **HU03** | Listado de artistas | 3 | - Crear pantalla de artistas.<br>- Consumir endpoint de consulta.<br>- Mapear modelos de artista.<br>- Habilitar navegación al detalle. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/be359f32-8ac0-4107-a5e1-2af846b8a499" /> |
+| **HU04** | Detalle de un artista | 5 | - Crear pantalla de detalle de artista.<br>- Recibir ID y consultar endpoint.<br>- Mostrar info detallada y asociados.<br>- Validar navegación. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8b4d0dab-d285-4571-9a74-b153bf8ae2b5" /> |
+| **HU05** | Listado de coleccionistas | 3 | - Crear pantalla de coleccionistas.<br>- Consumir endpoint de consulta.<br>- Mostrar información resumida.<br>- Implementar manejo de errores. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/db379479-eb98-470f-aa76-4f75fe398e05" /> |
+| **HU06** | Detalle de coleccionista | 5 | - Crear pantalla de detalle.<br>- Consumir endpoint de detalle.<br>- Mostrar información completa.<br>- Validar navegación. | <<img width="300" alt="image" src="https://github.com/user-attachments/assets/064f3732-6f1f-41bf-9b65-a0912e614c07" /> |
+| **HU07** | Crear un álbum | 5 | - Crear pantalla de creación.<br>- Implementar formulario y validaciones.<br>- Consumir endpoint POST.<br>- Feedback de confirmación/error. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/769619a6-209b-4e95-8fc4-594267097440" /> |
+| **HU10** | Agregar artistas favoritos | 5 | - Implementar componente de favorito.<br>- Consumir servicio de asociación.<br>- Reflejar cambio en UI.<br>- Manejar errores de red. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8a5ed45a-5e3b-4fe4-a914-d344501fdb42" /> |
+
+---
+
+## Diseño UX/UI
+
+Los prototipos de alta fidelidad y la definición de componentes se encuentran en el siguiente enlace:
+
+> 🔗 **[Enlace al proyecto en Figma / Herramienta de Diseño](https://www.figma.com/design/dRnNe51XoIiQQdfoSYpAsg/Albumes-Mockups?node-id=0-1&t=CbrYtRW9GZcgraps-1)**
+
+### Componentes Globales
+* **Header:** Barra de navegación superior fija (Fixed Top).
+* **Navigation:** Menú de navegación principal fijo en la base (Fixed Bottom).
+* **Estados:** Definición de vistas para *Loading*, *Empty State* y *Error*.
+
+---
 
 ## Consideraciones técnicas
 
