@@ -22,5 +22,16 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 [8. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#8-retrospectiva)  
 
 ### [Sprint 1](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1)
+
+[1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#1-objetivo-del-sprint)  
+[2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#2-hu-seleccionadas)  
+
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
+
+[1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
+[2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#2-hu-seleccionadas)  
+
 ### [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
+
+[1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#1-objetivo-del-sprint)  
+[2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#2-hu-seleccionadas)  
