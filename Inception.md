@@ -12,7 +12,7 @@ Se acordó que el proyecto corresponde al desarrollo de una aplicación móvil A
 
 ## 3. Reglas de trabajo
 
-[Acuerdos y mecánica de trabajo del equipo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Acuerdos-y-mec%C3%A1nica-de-trabajo-del-equipo)
+[Acuerdos y mecánica de trabajo del equipo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
 
 ## 4. Repositorio
 
