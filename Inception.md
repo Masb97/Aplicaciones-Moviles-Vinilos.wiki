@@ -34,12 +34,10 @@ Este backlog representa el alcance funcional inicial del proyecto y será refina
 
 ## 6. Diseño UX/UI
 
-## 7. Repositorio
-
-## 8. Actas de Reunión
+## 7. Actas de Reunión
 
 [Acta reunión inception - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQARzZ8hFcZ0Qp5_BzKaLxiGASVRe3ahkXZ9kUQRupMrmNI?e=i1boNE)
 
 [Acta reunión inception (Seguimiento) - Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQBL7xtYGpMfS5LV5Kck5OhyAVr_y9DK1Ob-xsrgVhzmj4w)
 
-## 9. Retrospectiva
+## 8. Retrospectiva
