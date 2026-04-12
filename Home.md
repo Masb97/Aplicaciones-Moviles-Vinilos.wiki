@@ -7,8 +7,20 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 |Manuel Alejandro Soler Barrera|m.solerb@uniandes.edu.co|Developer|
 |Pedro Camargo|p.camargoj@uniandes.edu.co|Developer|
 |Santiago Aparicio|s.aparicio11@uniandes.edu.co|Developer|
-### Inception
-[Inception](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception)
+
+### [Inception](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception)
+
+* [1. Contexto del proyecto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#1-contexto-del-proyecto)
+* [2. Alcance inicial del producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#2-alcance-inicial-del-producto)
+* [3. Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#3-reglas-de-trabajo)
+* [4. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#4-repositorio)
+* [5. Backlog / Planeación](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#5-backlog--planeaci%C3%B3n)
+* [5.1 Backlog de Producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#51-backlog-de-producto)
+* [5.2 Planeación por Iteración](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#52-planeaci%C3%B3n-por-iteraci%C3%B3n)
+* [6. Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#6-dise%C3%B1o-uxui)
+* [7. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#7-actas-de-reuni%C3%B3n)
+* [8. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#8-retrospectiva)
+
 ### Sprint 1
 [Sprint 1](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1)
 ### Sprint 2
