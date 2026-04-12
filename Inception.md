@@ -32,6 +32,8 @@ Este backlog representa el alcance funcional inicial del proyecto y será refina
 
 ### 5.2 Planeación por Iteración
 
+El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene la gestión y seguimiento de las historias de usuario definidas en el backlog, incluyendo sus milestones, estimación, asignación y subtareas.
+
 ## 6. Diseño UX/UI
 
 ## 7. Actas de Reunión
