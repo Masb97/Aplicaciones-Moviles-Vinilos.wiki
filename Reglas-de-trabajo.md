@@ -1,9 +1,5 @@
 # Acuerdos y mecánica de trabajo del equipo
 
-> Documento de referencia para la organización, comunicación y seguimiento del trabajo colaborativo del equipo.
-
----
-
 ## 1. Integrantes del equipo
 
 | Nº | Nombre completo | Correo electrónico |
