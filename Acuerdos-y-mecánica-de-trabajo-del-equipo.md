@@ -1,5 +1,3 @@
-# Acuerdos y mecánica de trabajo del equipo
-
 ## 1. Integrantes del equipo
 
 | Nº | Nombre completo | Correo electrónico |
