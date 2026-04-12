@@ -15,5 +15,3 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
 ### Sprint 3
 [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
-### Diseño UX/UI
-[Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Dise%C3%B1o-UX-UI)
