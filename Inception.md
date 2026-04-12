@@ -59,9 +59,11 @@ El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene l
 ## 8. Retrospectiva
 
 ¿Qué hicimos bien?
+
 Durante la iteración de inceptión identificamos varios aspectos positivos en nuestro trabajo en equipo: mantuvimos una comunicación fluida con respuestas oportunas entre los integrantes, y cumplimos con puntualidad en las reuniones establecidas. Esto contribuyó a agilizar la ejecución de tareas dentro de los tiempos esperados.
 
 ¿Por mejorar?
+
 Durante la iteración de inceptión identificamos que no estimamos correctamente el esfuerzo requerido para cada tarea, lo que ocasionó que en algunos casos un integrante asumiera más carga de trabajo que los demás. Por ello, es importante dedicar más tiempo a la planeación. Adicionalmente, en varias ocasiones las reuniones se realizaban al inicio de la semana, pero el avance real comenzaba hacia el final, lo que no dejaba margen para revisar el trabajo pendiente ni hacer ajustes a tiempo.
 
 ¿Qué vamos a incluir?
