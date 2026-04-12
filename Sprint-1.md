@@ -3,8 +3,8 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 
 ## 2. HU seleccionadas
 
-* [Consultar catálogo de álbumes](url)
-* [Consultar listado de artistas](url)
+* [Consultar catálogo de álbumes](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto#seccion-hu01)
+* [Consultar listado de artistas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto#seccion-hu03)
 
 ## 3. Documentación Diseño / Arquitectura
 ## 4. Estrategia de pruebas
