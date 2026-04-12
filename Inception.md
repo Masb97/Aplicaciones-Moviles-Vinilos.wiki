@@ -10,11 +10,18 @@ Asimismo, se validó que el proyecto debe ejecutarse bajo un proceso iterativo e
 
 Se acordó que el proyecto corresponde al desarrollo de una aplicación móvil Android en Kotlin, conectada a una API REST ya existente o muy similar a la usada en la aplicación web de Vinilos. El propósito principal es ofrecer en móvil la funcionalidad del sistema actual, respetando las limitaciones y buenas prácticas de Android.
 
-## 3. Alcance inicial del producto
+## 3. Repositorio
 
+## 4. Backlog / Planeación
 
-## 3. Actas de Reunión
+## 5. Diseño UX/UI
+
+## 6. Repositorio
+
+## 7. Actas de Reunión
 
 [Acta reunión inception - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQARzZ8hFcZ0Qp5_BzKaLxiGASVRe3ahkXZ9kUQRupMrmNI?e=i1boNE)
 
 [Acta reunión inception (Seguimiento) - Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQBL7xtYGpMfS5LV5Kck5OhyAVr_y9DK1Ob-xsrgVhzmj4w)
+
+## 8. Retrospectiva
