@@ -36,6 +36,8 @@ El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene l
 
 ## 6. Diseño UX/UI
 
+[Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Dise%C3%B1o-UX-UI)
+
 ## 7. Actas de Reunión
 
 [Acta reunión inception - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQARzZ8hFcZ0Qp5_BzKaLxiGASVRe3ahkXZ9kUQRupMrmNI?e=i1boNE)
