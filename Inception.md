@@ -34,6 +34,18 @@ Este backlog representa el alcance funcional inicial del proyecto y será refina
 
 El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene la gestión y seguimiento de las historias de usuario definidas en el backlog, incluyendo sus milestones, estimación, asignación y subtareas.
 
+**Sprint 1** 
+* Objetivo del sprint
+* HU seleccionadas
+
+**Sprint 2** 
+* Objetivo del sprint
+* HU seleccionadas
+
+**Sprint 3** 
+* Objetivo del sprint
+* HU seleccionadas
+
 ## 6. Diseño UX/UI
 
 [Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Dise%C3%B1o-UX-UI)
