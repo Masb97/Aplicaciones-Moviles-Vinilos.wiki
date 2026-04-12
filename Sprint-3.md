@@ -1,5 +1,5 @@
 ## 1. Objetivo del sprint
-Implementar funcionalidades de consulta detallada de álbumes y artistas, junto con la visualización del listado de coleccionistas.
+Implementar funcionalidades de detalle de coleccionistas, creación de álbumes y gestión de artistas favoritos.
 
 ## 2. HU seleccionadas
 
