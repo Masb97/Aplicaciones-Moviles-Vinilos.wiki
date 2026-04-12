@@ -10,27 +10,3 @@
 | **HU06** | Detalle de coleccionista | 5 | - Crear pantalla de detalle.<br>- Consumir endpoint de detalle.<br>- Mostrar información completa.<br>- Validar navegación. | <<img width="300" alt="image" src="https://github.com/user-attachments/assets/064f3732-6f1f-41bf-9b65-a0912e614c07" /> |
 | **HU07** | Crear un álbum | 5 | - Crear pantalla de creación.<br>- Implementar formulario y validaciones.<br>- Consumir endpoint POST.<br>- Feedback de confirmación/error. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/769619a6-209b-4e95-8fc4-594267097440" /> |
 | **HU10** | Agregar artistas favoritos | 5 | - Implementar componente de favorito.<br>- Consumir servicio de asociación.<br>- Reflejar cambio en UI.<br>- Manejar errores de red. | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8a5ed45a-5e3b-4fe4-a914-d344501fdb42" /> |
-
----
-
-## Diseño UX/UI
-
-Los prototipos de alta fidelidad y la definición de componentes se encuentran en el siguiente enlace:
-
-> 🔗 **[Enlace al proyecto en Figma / Herramienta de Diseño](https://www.figma.com/design/dRnNe51XoIiQQdfoSYpAsg/Albumes-Mockups?node-id=0-1&t=CbrYtRW9GZcgraps-1)**
-
-### Componentes Globales
-* **Header:** Barra de navegación superior fija (Fixed Top).
-* **Navigation:** Menú de navegación principal fijo en la base (Fixed Bottom).
-* **Estados:** Definición de vistas para *Loading*, *Empty State* y *Error*.
-
----
-
-## Consideraciones técnicas
-
-- Desarrollo en **Kotlin**.
-- Implementación en **Android Studio**.
-- Consumo de servicios REST del backend entregado.
-- Manejo de estados de carga, éxito y error.
-- Navegación entre pantallas.
-- Ajuste visual según los lineamientos UX/UI definidos en la wiki.
