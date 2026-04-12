@@ -1,7 +1,3 @@
-# Backlog de producto
-
-La wiki del proyecto contiene la descripción del backlog de producto, los puntos de historia de usuario, el listado de tareas y el diseño UX/UI. La aplicación será desarrollada en **Kotlin** en **Android Studio**, consumiendo un **backend ya provisto**.
-
 ## Historias de usuario y tareas
 
 | ID | Historia de usuario | Puntos | Tareas | Mockup |
