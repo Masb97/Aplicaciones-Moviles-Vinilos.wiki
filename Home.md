@@ -17,8 +17,6 @@ Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
 ### Product backlog
 [Product backlog](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Product_Backlog)
-### Planeación por iteración
-[Planeación por iteración](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Planeaci%C3%B3n-por-iteraci%C3%B3n)
 ### Diseño UX/UI
 [Diseño UX/UI](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Dise%C3%B1o-UX-UI)
 ### Contrato y reglas de equipo
