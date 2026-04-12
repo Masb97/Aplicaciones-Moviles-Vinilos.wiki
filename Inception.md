@@ -24,6 +24,14 @@ Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles
 
 ## 5. Backlog / Planeación
 
+### 5.1 Backlog de Producto
+
+Este backlog representa el alcance funcional inicial del proyecto y será refinado de manera iterativa a lo largo del desarrollo.
+
+[Backlog de producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto)
+
+### 5.2 Planeación por Iteración
+
 ## 6. Diseño UX/UI
 
 ## 7. Repositorio
