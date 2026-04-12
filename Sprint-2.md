@@ -4,3 +4,4 @@
 ## 4. Repositorio
 ## 5. APK Actualizado
 ## 6. Readme
+## 7. Retrospectiva
