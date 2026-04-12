@@ -16,6 +16,12 @@ Se acordó que el proyecto corresponde al desarrollo de una aplicación móvil A
 
 ## 4. Repositorio
 
+Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
+
+* main / releases para versiones liberables
+* develop para integración
+* feature/ para implementación de funcionalidades
+
 ## 5. Backlog / Planeación
 
 ## 6. Diseño UX/UI
