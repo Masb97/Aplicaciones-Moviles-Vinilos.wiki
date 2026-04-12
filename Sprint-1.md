@@ -1,7 +1,9 @@
-## 1. Documentación Diseño / Arquitectura
-## 2. Estrategia de pruebas
-## 3. Artefactos de pruebas
-## 4. Repositorio
-## 5. APK Actualizado
-## 6. Readme
-## 7. Retrospectiva
+## 1. Objetivo del sprint
+## 2. HU seleccionadas
+## 3. Documentación Diseño / Arquitectura
+## 4. Estrategia de pruebas
+## 5. Artefactos de pruebas
+## 6. Repositorio
+## 7. APK Actualizado
+## 8. Readme
+## 9. Retrospectiva
