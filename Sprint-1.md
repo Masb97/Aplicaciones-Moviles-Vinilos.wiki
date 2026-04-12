@@ -3,8 +3,8 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 
 ## 2. HU seleccionadas
 
-* [Consultar catálogo de álbumes](https://github.com/users/Masb97/projects/2?pane=issue&itemId=170267175&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C1)
-* [Consultar listado de artistas](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267367&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C3)
+* [HU01: Consultar catálogo de álbumes](https://github.com/users/Masb97/projects/2?pane=issue&itemId=170267175&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C1)
+* [HU03: Consultar el listado de artistas](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267367&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C3)
 
 ## 3. Documentación Diseño / Arquitectura
 ## 4. Estrategia de pruebas
