@@ -1,4 +1,3 @@
-Welcome to the Aplicaciones-Moviles-Vinilos wiki!
 ### Integrantes
 
 |Nombre|Correo|Rol|
