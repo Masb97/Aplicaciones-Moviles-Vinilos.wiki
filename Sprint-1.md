@@ -13,4 +13,5 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 ## 7. APK Actualizado
 ## 8. Readme
 ## 9. Actas de reunión
+[Acta reunión Sprint-1 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQARzZ8hFcZ0Qp5_BzKaLxiGASVRe3ahkXZ9kUQRupMrmNI?e=i1boNE)
 ## 10. Retrospectiva
