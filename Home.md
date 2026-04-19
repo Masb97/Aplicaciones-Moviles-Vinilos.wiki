@@ -27,7 +27,7 @@
 [3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#3-documentaci%C3%B3n-dise%C3%B1o--arquitectura)  
 [4. Estrategia de pruebas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#4-estrategia-de-pruebas)  
 [5. Artefactos de prueba](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#5-artefactos-de-pruebas)  
-[6. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#6-repositorio)
+[6. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#6-repositorio)  
 [9. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#9-actas-de-reuni%C3%B3n)  
 
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
