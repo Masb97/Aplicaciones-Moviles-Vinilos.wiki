@@ -24,6 +24,9 @@
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#1-objetivo-del-sprint)  
 [2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#2-hu-seleccionadas)  
+[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#7-actas-de-reuni%C3%B3n) 
+[7. Estrategia de pruebas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#7-actas-de-reuni%C3%B3n)  
+[7. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#7-actas-de-reuni%C3%B3n)  
 
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
 
