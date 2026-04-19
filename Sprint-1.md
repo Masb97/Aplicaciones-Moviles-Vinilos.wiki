@@ -7,7 +7,8 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 * [HU03: Consultar el listado de artistas](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267367&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C3)
 
 ## 3. Documentación Diseño / Arquitectura
-## 4. Estrategia de pruebas
+## 4. Estrategia de pruebas(Para entrega de avance en word porque puede estar sujeto a cambios y entrega final estará en PDF)
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia fe pruebas - Sprint 1](https://github.com/users/Masb97/projects/2?pane=issue&itemId=170267175&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C1)
 ## 5. Artefactos de pruebas
 ## 6. Repositorio
 ## 7. APK Actualizado
