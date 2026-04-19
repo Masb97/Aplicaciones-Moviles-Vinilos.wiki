@@ -8,7 +8,7 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 
 ## 3. Documentación Diseño / Arquitectura
 ## 4. Estrategia de pruebas(Para entrega de avance en word porque puede estar sujeto a cambios y entrega final estará en PDF)
-Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia fe pruebas - Sprint 1](hhttps://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQD_TjDvvGMwSblXsjVx-CeyAR6YoVv1YAI1YWXu-AuDTqA?e=2E0mag)
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQD_TjDvvGMwSblXsjVx-CeyAR6YoVv1YAI1YWXu-AuDTqA?e=2E0mag)
 ## 5. Artefactos de pruebas
 ## 6. Repositorio
 ## 7. APK Actualizado
