@@ -12,5 +12,5 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 ## 6. Repositorio
 ## 7. APK Actualizado
 ## 8. Readme
-## 8. Actas de reunión
-## 9. Retrospectiva
+## 9. Actas de reunión
+## 10. Retrospectiva
