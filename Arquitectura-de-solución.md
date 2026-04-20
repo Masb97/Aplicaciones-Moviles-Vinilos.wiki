@@ -30,6 +30,7 @@ El diseño de la solución está condicionado por las siguientes restricciones:
 
 La aplicación está diseñada siguiendo el patrón MVVM (Model-View-ViewModel) con separación estricta en tres capas: Presentación, Dominio y Datos. Este diseño garantiza que cada capa tenga una única responsabilidad, facilite las pruebas unitarias y permita escalar el proyecto de forma ordenada.
 
-
+## 5. Vista de Contexto
+<img width="442" height="322" alt="Vista de contexto" src="https://github.com/user-attachments/assets/ed881162-ed86-4361-b62f-035d333f6939" />
 
 
