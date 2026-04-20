@@ -13,6 +13,18 @@ Construir una aplicación móvil en Kotlin que:
 
 El alcance funcional del sistema está definido por las [historias de usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto) del proyecto.
 
+## 3. Restricciones
+El diseño de la solución está condicionado por las siguientes restricciones:
+
+### Tecnológicas
+* Uso de Kotlin como lenguaje de desarrollo
+* Plataforma objetivo Android
+* Integración con una [API REST](https://github.com/TheSoftwareDesignLab/BackVynils) existente
+* Comunicación mediante HTTP
+### De proceso
+* Uso de GitFlow como modelo de ramas
+* Uso obligatorio de Pull Requests
+* Desarrollo iterativo en 8 semanas
 
 
 
