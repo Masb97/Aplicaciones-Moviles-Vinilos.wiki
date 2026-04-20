@@ -35,4 +35,8 @@ La aplicación está diseñada siguiendo el patrón MVVM (Model-View-ViewModel) 
 ## 5. Vista de Contexto
 <img width="442" height="322" alt="Vista de contexto" src="https://github.com/user-attachments/assets/ed881162-ed86-4361-b62f-035d333f6939" />
 
+## 6. Decisiones Arquitectónicas
 
+* **Uso de MVVM:** Permite separar UI de lógica de negocio y mejorar testabilidad
+* **Consumo de API mediante Retrofit:** Facilita integración con servicios REST
+* **Uso de DTO + Mappers:** Evita acoplamiento con contratos del backend
