@@ -1,0 +1,1 @@
+La aplicación sigue el patrón MVVM (Model-View-ViewModel) con separación en tres capas.
