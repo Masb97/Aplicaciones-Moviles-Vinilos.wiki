@@ -11,5 +11,8 @@ Construir una aplicación móvil en Kotlin que:
 
 ## 2. Alcance Funcional
 
+El alcance funcional del sistema está definido por las [historias de usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto) del proyecto.
+
+
 
 
