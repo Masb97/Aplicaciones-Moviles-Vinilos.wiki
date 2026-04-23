@@ -69,6 +69,5 @@ La aplicación se organiza por features, donde cada funcionalidad agrupa sus com
 ├── core/
 │   ├── network/
 │   ├── cache/
-│   ├── ui/
 │   └── utils/ 
 ```
