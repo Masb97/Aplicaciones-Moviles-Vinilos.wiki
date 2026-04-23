@@ -26,16 +26,16 @@ El diseño de la solución está condicionado por las siguientes restricciones:
 * Uso obligatorio de Pull Requests
 * Desarrollo iterativo en 8 semanas
 
-## 4. Arquitectura de Alto Nivel
+## 4. Vista de Contexto
+<img width="442" height="322" alt="Vista de contexto" src="https://github.com/user-attachments/assets/ed881162-ed86-4361-b62f-035d333f6939" />
+
+## 5. Arquitectura de Alto Nivel
 
 La aplicación está diseñada siguiendo el patrón MVVM clásico (Model-View-ViewModel). La arquitectura se organiza en dos capas principales: Presentación (Views y ViewModels) y Modelo (Repository, API y cache). Este enfoque permite separar responsabilidades, facilitar las pruebas unitarias y mantener una solución simple y mantenible.
 
 Adicionalmente, la solución incorpora principios de Clean Architecture, promoviendo una separación clara de responsabilidades y un bajo acoplamiento entre componentes.
 
 <img width="631" height="399" alt="Arquitectura de Alto Nivel" src="https://github.com/user-attachments/assets/7fa3fd9f-20cf-443d-a0db-c64e56e24c7b" />
-
-## 5. Vista de Contexto
-<img width="442" height="322" alt="Vista de contexto" src="https://github.com/user-attachments/assets/ed881162-ed86-4361-b62f-035d333f6939" />
 
 ## 6. Decisiones Arquitectónicas
 
