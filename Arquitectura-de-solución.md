@@ -31,14 +31,16 @@ El diseño de la solución está condicionado por las siguientes restricciones:
 
 ## 5. Arquitectura de Alto Nivel
 
-La aplicación está diseñada siguiendo el patrón MVVM clásico (Model-View-ViewModel). La arquitectura se organiza en dos capas principales: Presentación (Views y ViewModels) y Modelo (Repository, API y cache). Este enfoque permite separar responsabilidades, facilitar las pruebas unitarias y mantener una solución simple y mantenible.
+La aplicación está diseñada siguiendo el patrón **MVVM clásico (Model-View-ViewModel)**. La arquitectura se organiza en dos capas principales: Presentación (Views y ViewModels) y Modelo (Repository, API y cache). Este enfoque permite separar responsabilidades, facilitar las pruebas unitarias y mantener una solución simple y mantenible.
 
-Adicionalmente, la solución incorpora principios de Clean Architecture, promoviendo una separación clara de responsabilidades y un bajo acoplamiento entre componentes.
+Adicionalmente, la solución incorpora principios de **Clean Architecture**, promoviendo una separación clara de responsabilidades y un bajo acoplamiento entre componentes.
 
 <img width="631" height="399" alt="Arquitectura de Alto Nivel" src="https://github.com/user-attachments/assets/7fa3fd9f-20cf-443d-a0db-c64e56e24c7b" />
 
 ## 6. Decisiones Arquitectónicas
 
-* **Uso de MVVM:** Permite separar UI de lógica de negocio y mejorar testabilidad
+* **Uso de MVVM clásico:** Permite separar la UI de la lógica de presentación, delegando la gestión del estado al ViewModel
+* **Adopción de  Clean Architecture:** Favorece el desacoplamiento y la organización del código mediante separación de responsabilidades
+* **Repository Pattern:** Centraliza el acceso a datos y abstrae las fuentes (API REST y cache local)
 * **Consumo de API mediante Retrofit:** Facilita integración con servicios REST
 * **Uso de DTO + Mappers:** Evita acoplamiento con contratos del backend
