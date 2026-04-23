@@ -45,7 +45,7 @@ Adicionalmente, la solución incorpora principios de **Clean Architecture**, pro
 * **Consumo de API mediante Retrofit:** Facilita integración con servicios REST
 * **Uso de DTO + Mappers:** Evita acoplamiento con contratos del backend
 
-## 7. Organización del Código (por Features)
+## 7. Organización del Código
 
 La aplicación se organiza por features, donde cada funcionalidad agrupa sus componentes siguiendo MVVM clásico. Esto facilita la modularidad, el trabajo en equipo y mantiene coherencia con los principios de Clean Architecture.
 
