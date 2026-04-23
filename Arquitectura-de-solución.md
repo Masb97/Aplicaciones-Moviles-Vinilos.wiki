@@ -44,3 +44,29 @@ Adicionalmente, la solución incorpora principios de **Clean Architecture**, pro
 * **Repository Pattern:** Centraliza el acceso a datos y abstrae las fuentes (API REST y cache local)
 * **Consumo de API mediante Retrofit:** Facilita integración con servicios REST
 * **Uso de DTO + Mappers:** Evita acoplamiento con contratos del backend
+
+## 7. Organización del Código (por Features)
+
+La aplicación se organiza por features, donde cada funcionalidad agrupa sus componentes siguiendo MVVM clásico. Esto facilita la modularidad, el trabajo en equipo y mantiene coherencia con los principios de Clean Architecture.
+
+```
+├── features/
+│   ├── albums/
+│   │   ├── view/
+│   │   ├── viewmodel/
+│   │   └── model/
+│   │
+│   ├── artists/
+│   │   ├── view/
+│   │   ├── viewmodel/
+│   │   └── model/
+│   │
+│   ├── collectors/
+│   │   ├── view/
+│   │   ├── viewmodel/
+│   │   └── model/
+│
+├── core/
+│   ├── network/
+│   ├── cache/
+│   └── utils/ ```
