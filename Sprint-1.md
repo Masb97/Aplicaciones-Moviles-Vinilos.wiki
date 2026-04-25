@@ -9,9 +9,9 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 ## 3. Documentación Diseño / Arquitectura
 [Arquitectura de solución](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n)
 
-## 4. Estrategia de pruebas(Para entrega de avance en word porque puede estar sujeto a cambios y entrega final estará en PDF)
+## 4. Estrategia de pruebas
 Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQD_TjDvvGMwSblXsjVx-CeyAR6YoVv1YAI1YWXu-AuDTqA?e=2E0mag)
-## 5. Artefactos de pruebas(Para entrega de avance en word porque puede estar sujeto a cambios y entrega final estará en PDF)
+## 5. Artefactos de pruebas
 Se propone los siguientes artefactos de pruebas para el desarrollo del sprint 1 [Artefactos de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQDDApGflci9TIuUp5h4jwX6Afa5uvcIrfcK0K9QNOJUflQ?e=IB8Bbr)
 ## 6. Repositorio
 Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
