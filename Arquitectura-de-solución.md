@@ -71,3 +71,7 @@ La aplicación se organiza por features, donde cada funcionalidad agrupa sus com
 │   ├── cache/
 │   └── utils/ 
 ```
+
+## 8. Detalle Arquitectónico por Historias de Usuario
+
+En esta sección se presentan los diagramas de arquitectura asociados a las historias de usuario. Estos diagramas permiten evidenciar la trazabilidad entre los requerimientos funcionales y la solución implementada, así como la aplicación del patrón MVVM en cada funcionalidad.
