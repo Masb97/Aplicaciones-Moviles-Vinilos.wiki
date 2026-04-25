@@ -25,5 +25,7 @@ Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles
 [Ver Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos#vinilos---aplicaciones-m%C3%B3viles-uniandes)
 
 ## 9. Actas de reunión
-* [Acta reunión Sprint-1 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQDKUjuqQY3hRaKGoG0fQVfYAUW7uUy9J6vRQTocxIp3nd8?e=Ow9D75)
+* [Acta reunión Sprint 1 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQDKUjuqQY3hRaKGoG0fQVfYAUW7uUy9J6vRQTocxIp3nd8?e=Ow9D75)
+* [Acta reunión Sprint 1 (Seguimiento) - Semana 2 ](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCyDRovrGORRrpFoi4xpwzpAWcVNPwcNALYDSiUH6875gs)
+
 ## 10. Retrospectiva
