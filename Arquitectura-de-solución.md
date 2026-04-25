@@ -75,3 +75,15 @@ La aplicación se organiza por features, donde cada funcionalidad agrupa sus com
 ## 8. Detalle Arquitectónico por Historias de Usuario
 
 En esta sección se presentan los diagramas de arquitectura asociados a las historias de usuario. Estos diagramas permiten evidenciar la trazabilidad entre los requerimientos funcionales y la solución implementada, así como la aplicación del patrón MVVM en cada funcionalidad.
+
+### 8.1 HU01 – Consultar catálogo de álbumes
+Permite al usuario visualizar el listado de álbumes disponibles en la aplicación.
+
+#### 8.1.1 Diagrama de Paquetes
+(Incluir diagrama)
+
+#### 8.1.2 Diagrama de Componentes
+(Incluir diagrama)
+
+#### 8.1.3 Diagrama de Clases
+(Incluir diagrama)
