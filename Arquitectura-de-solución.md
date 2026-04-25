@@ -87,3 +87,15 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 
 #### 8.1.3 Diagrama de Clases
 (Incluir diagrama)
+
+### 8.2 HU03 – Consultar listado de artistas
+Permite al usuario visualizar el listado de artistas registrados en el sistema.
+
+#### 8.2.1 Diagrama de Paquetes
+(Incluir diagrama)
+
+#### 8.2.2 Diagrama de Componentes
+(Incluir diagrama)
+
+#### 8.2.3 Diagrama de Clases
+(Incluir diagrama)
