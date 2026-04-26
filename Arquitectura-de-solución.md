@@ -35,10 +35,8 @@ La aplicación está diseñada siguiendo el patrón **MVVM clásico (Model-View-
 
 Adicionalmente, la solución incorpora principios de **Clean Architecture**, promoviendo una separación clara de responsabilidades y un bajo acoplamiento entre componentes.
 
-<img width="631" height="399" alt="Arquitectura de Alto Nivel" src="https://github.com/user-attachments/assets/7fa3fd9f-20cf-443d-a0db-c64e56e24c7b"
-<img width="884" height="565" alt="Screenshot 2026-04-25 at 7 33 29 PM" src="https://github.com/user-attachments/assets/aa84bf7f-1a73-435a-9dd8-8de597086743" />
- />
-
+<img width="884" height="565" alt="Arquitectura de Alto Nivel src="https://github.com/user-attachments/assets/aa84bf7f-1a73-435a-9dd8-8de597086743" />
+ 
 ## 6. Decisiones Arquitectónicas
 
 * **Uso de MVVM clásico:** Permite separar la UI de la lógica de presentación, delegando la gestión del estado al ViewModel
