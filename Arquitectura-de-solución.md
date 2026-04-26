@@ -84,7 +84,6 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 
 #### 8.1.2 Diagrama de Paquetes
 <img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
-<img width="1022" height="579" alt="Screenshot 2026-04-25 at 7 29 26 PM" src="https://github.com/user-attachments/assets/304bc350-38cd-4b2e-9a4f-4815c5f7040c" />
 
 #### 8.1.3 Diagrama de Clases
 (Incluir diagrama)
