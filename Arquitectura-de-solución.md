@@ -92,9 +92,7 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 Permite al usuario visualizar el listado de artistas registrados en el sistema.
 
 #### 8.2.1 Diagrama de Componentes
-<img width="924" height="534" alt="Screenshot 2026-04-26 at 9 47 25 AM" src="https://github.com/user-attachments/assets/d4048894-b16a-41d2-a69c-00eeaa3a4073" />
-
-
+<img width="924" height="534" alt="Diagrama de Componentes HU03" src="https://github.com/user-attachments/assets/d4048894-b16a-41d2-a69c-00eeaa3a4073" />
 
 #### 8.2.2 Diagrama de Paquetes
 (Incluir diagrama)
