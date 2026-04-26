@@ -13,4 +13,3 @@ Implementar funcionalidades de detalle de coleccionistas, creación de álbumes 
 ## 6. Repositorio
 ## 7. APK Actualizado
 ## 8. Readme
-## 9. Retrospectiva
