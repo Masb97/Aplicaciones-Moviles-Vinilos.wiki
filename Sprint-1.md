@@ -8,7 +8,7 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 
 ## 3. Documentación Diseño / Arquitectura
 * [Arquitectura de solución](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n)
-* [Detalle Arquitectónico por Historias de Usuario (HU01 - HU03)](url)
+* [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#8-detalle-arquitect%C3%B3nico-por-historias-de-usuario)
 
 ## 4. Estrategia de pruebas
 Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQD_TjDvvGMwSblXsjVx-CeyAR6YoVv1YAI1YWXu-AuDTqA?e=2E0mag)
