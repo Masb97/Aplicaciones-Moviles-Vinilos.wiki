@@ -44,6 +44,7 @@ Adicionalmente, la solución incorpora principios de **Clean Architecture**, pro
 * **Repository Pattern:** Centraliza el acceso a datos y abstrae las fuentes (API REST y cache local)
 * **Consumo de API mediante Retrofit:** Facilita integración con servicios REST
 * **Uso de DTO + Mappers:** Evita acoplamiento con contratos del backend
+* **Patrón FragmentFactory:** Para mocks en Espresso, intercepta la construcción del Fragment para inyectar un repositorio fake sin modificar código de producción
 
 ## 7. Organización del Código
 
