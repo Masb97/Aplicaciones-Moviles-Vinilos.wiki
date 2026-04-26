@@ -28,6 +28,8 @@
 [4. Estrategia de pruebas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#4-estrategia-de-pruebas)  
 [5. Artefactos de prueba](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#5-artefactos-de-pruebas)  
 [6. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#6-repositorio)  
+[7. APK actualizado(https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#7-apk-actualizado)  
+[8. Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#8-readme)  
 [9. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#9-actas-de-reuni%C3%B3n)  
 
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
