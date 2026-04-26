@@ -95,7 +95,7 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 (Incluir diagrama)
 
 #### 8.2.2 Diagrama de Paquetes
-<img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
+(Incluir diagrama)
 
 #### 8.2.3 Diagrama de Clases
 (Incluir diagrama)
