@@ -49,6 +49,10 @@ Adicionalmente, la solución incorpora principios de **Clean Architecture**, pro
 
 La aplicación se organiza por features, donde cada funcionalidad agrupa sus componentes siguiendo MVVM clásico. Esto facilita la modularidad, el trabajo en equipo y mantiene coherencia con los principios de Clean Architecture.
 
+* ```core/``` — Componentes compartidos: Contiene todo lo que no pertenece a ninguna historia de usuario en particular, pero que múltiples features necesitan para funcionar.
+
+* ```features/``` — Funcionalidades de negocio: Cada carpeta dentro de features/ representa una capacidad visible para el usuario, alineada directamente con una historia de usuario del backlog. Su estructura interna es siempre la misma, siguiendo MVVM:
+
 ```
 ├── features/
 │   ├── albums/
