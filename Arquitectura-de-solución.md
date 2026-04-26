@@ -95,7 +95,8 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 <img width="924" height="534" alt="Diagrama de Componentes HU03" src="https://github.com/user-attachments/assets/d4048894-b16a-41d2-a69c-00eeaa3a4073" />
 
 #### 8.2.2 Diagrama de Paquetes
-(Incluir diagrama)
+<img width="905" height="514" alt="Diagrama de Paquetes HU03" src="https://github.com/user-attachments/assets/aecd5bf0-1ca4-4239-ae99-c1b8b2c2252f" />
+
 
 #### 8.2.3 Diagrama de Clases
 (Incluir diagrama)
