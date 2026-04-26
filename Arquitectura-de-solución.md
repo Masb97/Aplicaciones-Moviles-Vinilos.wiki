@@ -86,10 +86,7 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 <img width="905" height="514" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/00ee1054-28cf-4cdc-a06a-cbe0efdf562a" />
 
 #### 8.1.3 Diagrama de Clases
-<img width="922" height="677" alt="Screenshot 2026-04-26 at 1 20 35 PM" src="https://github.com/user-attachments/assets/33db37f1-f3ce-467e-a0ec-7a9a4759638e" />
-
-
-<img width="929" height="666" alt="Diagrama de Clases HU01" src="https://github.com/user-attachments/assets/8bacd173-e2df-4df7-a2f8-19361c2a788d" />
+<img width="922" height="677" alt="Diagrama de Clases HU01" src="https://github.com/user-attachments/assets/33db37f1-f3ce-467e-a0ec-7a9a4759638e" />
 
 ### 8.2 HU03 – Consultar listado de artistas
 Permite al usuario visualizar el listado de artistas registrados en el sistema.
@@ -101,4 +98,5 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 <img width="905" height="514" alt="Diagrama de Paquetes HU03" src="https://github.com/user-attachments/assets/aecd5bf0-1ca4-4239-ae99-c1b8b2c2252f" />
 
 #### 8.2.3 Diagrama de Clases
-<img width="927" height="583" alt="Screenshot 2026-04-26 at 1 15 51 PM" src="https://github.com/user-attachments/assets/d001f183-ba6a-4083-8090-502c75b160c5" />
+<img width="922" height="609" alt="Diagrama de Clases HU03" src="https://github.com/user-attachments/assets/f4ecbde8-7f2f-4cb2-b2b5-9777ab258055" />
+
