@@ -31,7 +31,7 @@
 [7. APK actualizado](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#7-apk-actualizado)  
 [8. Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#8-readme)  
 [9. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#9-actas-de-reuni%C3%B3n)  
-
+[10. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#10-retrospectiva)
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
