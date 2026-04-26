@@ -57,4 +57,4 @@ El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene l
 [Acta reunión inception (Seguimiento) - Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQBL7xtYGpMfS5LV5Kck5OhyAVr_y9DK1Ob-xsrgVhzmj4w)
 
 ## 8. Retrospectiva
-
+[Ver Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#10-retrospectiva)
