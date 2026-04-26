@@ -21,11 +21,12 @@ Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles
 * develop para integración
 * feature/ para implementación de funcionalidades
 
+[Ver Release sprint 1](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/releases/tag/release_1.0)
+
 ## 7. APK Actualizado
 A continuación, una versión funcional de la aplicación está disponible para descarga.
 
 [Descargar APK](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/tree/main/app/release/app-release.apk)
-
 
 ## 8. Readme
 [Ver Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos#vinilos---aplicaciones-m%C3%B3viles-uniandes)
