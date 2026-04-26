@@ -79,11 +79,11 @@ En esta sección se presentan los diagramas de arquitectura asociados a las hist
 ### 8.1 HU01 – Consultar catálogo de álbumes
 Permite al usuario visualizar el listado de álbumes disponibles en la aplicación.
 
-#### 8.1.1 Diagrama de Paquetes
-<img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
-
-#### 8.1.2 Diagrama de Componentes
+#### 8.1.1 Diagrama de Componentes
 (Incluir diagrama)
+
+#### 8.1.2 Diagrama de Paquetes
+<img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
 
 #### 8.1.3 Diagrama de Clases
 (Incluir diagrama)
@@ -91,11 +91,11 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 ### 8.2 HU03 – Consultar listado de artistas
 Permite al usuario visualizar el listado de artistas registrados en el sistema.
 
-#### 8.2.1 Diagrama de Paquetes
+#### 8.2.1 Diagrama de Componentes
 (Incluir diagrama)
 
-#### 8.2.2 Diagrama de Componentes
-(Incluir diagrama)
+#### 8.2.2 Diagrama de Paquetes
+<img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
 
 #### 8.2.3 Diagrama de Clases
 (Incluir diagrama)
