@@ -13,7 +13,7 @@ Implementar funcionalidades de consulta para álbumes y artistas.
 ## 4. Estrategia de pruebas
 Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 1 [Estrategia de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQD_TjDvvGMwSblXsjVx-CeyAR6YoVv1YAI1YWXu-AuDTqA?e=2E0mag)
 ## 5. Artefactos de pruebas
-Se propone los siguientes artefactos de pruebas para el desarrollo del sprint 1 [Artefactos de pruebas - Sprint 1](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQDwXzSfbLAJQ7LiPLesYoA6Aflyjn-u2JGr4J6txZvOuD4?e=POHl2t)
+Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 1 junto con sus evidencias[Artefactos de pruebas - Sprint 1](hhttps://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQAgbLHzt_37TqhFsEOaLf9TAS7Ho8RZIOxilValkSWvxQ8?e=5xqqlm)
 ## 6. Repositorio
 Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
 
