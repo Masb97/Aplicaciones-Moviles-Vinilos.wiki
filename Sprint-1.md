@@ -35,3 +35,4 @@ A continuación, una versión funcional de la aplicación está disponible para 
 * [Acta reunión Sprint 1 (Seguimiento) - Semana 2 ](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCyDRovrGORRrpFoi4xpwzpAWcVNPwcNALYDSiUH6875gs)
 
 ## 10. Retrospectiva
+```TODO: Realizar en la primera sesión de la siguiente iteración```
