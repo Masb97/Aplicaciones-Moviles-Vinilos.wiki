@@ -58,6 +58,8 @@ El [Tablero](https://github.com/users/Masb97/projects/2) del proyecto contiene l
 
 ## 8. Retrospectiva
 
+Se hizo retrospectiva por medio de la metodología estrella de mar [Estrella de mar](https://miro.com/welcomeonboard/Y0xjR3l6QVpYQ2RXQW9RWnV3N1VxTlJRTVVlZEpORko4amRHSFRDUEFkQUJDUzFjTm5KajN4dFZEd2dUQk5XRTVlckJSUU9Lbm5Na3g0dmluaXVDdEhwVHBXNEJ0Sll5R3pQMEtSMjI3UytxU0podGVwcTIyVFVHN01Iamkzc3JzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=337369090943)
+
 ¿Qué hicimos bien?
 
 Durante la iteración de inceptión identificamos varios aspectos positivos en nuestro trabajo en equipo: mantuvimos una comunicación fluida con respuestas oportunas entre los integrantes, y cumplimos con puntualidad en las reuniones establecidas. Esto contribuyó a agilizar la ejecución de tareas dentro de los tiempos esperados.
