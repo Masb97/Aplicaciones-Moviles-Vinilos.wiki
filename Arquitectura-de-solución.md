@@ -80,7 +80,7 @@ En esta sección se presentan los diagramas de arquitectura asociados a las hist
 Permite al usuario visualizar el listado de álbumes disponibles en la aplicación.
 
 #### 8.1.1 Diagrama de Componentes
-(Incluir diagrama)
+<img width="940" height="458" alt="Diagrama de Componentes HU01" src="https://github.com/user-attachments/assets/eca04b86-3b62-47d3-b8f1-acefbf135493" />
 
 #### 8.1.2 Diagrama de Paquetes
 <img width="741" height="429" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/21e6143b-381b-4ea1-b3d9-295c9c2dd945" />
