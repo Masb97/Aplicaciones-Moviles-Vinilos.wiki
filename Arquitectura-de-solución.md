@@ -86,7 +86,8 @@ Permite al usuario visualizar el listado de álbumes disponibles en la aplicaci�
 <img width="905" height="514" alt="Diagrama de Paquetes HU01" src="https://github.com/user-attachments/assets/00ee1054-28cf-4cdc-a06a-cbe0efdf562a" />
 
 #### 8.1.3 Diagrama de Clases
-(Incluir diagrama)
+<img width="1027" height="730" alt="Screenshot 2026-04-25 at 8 27 13 PM" src="https://github.com/user-attachments/assets/49c30abe-7120-4717-9875-92637d76a965" />
+
 
 ### 8.2 HU03 – Consultar listado de artistas
 Permite al usuario visualizar el listado de artistas registrados en el sistema.
