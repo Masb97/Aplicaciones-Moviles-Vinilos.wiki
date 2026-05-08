@@ -13,4 +13,8 @@ Implementar funcionalidades de consulta detallada de álbumes y artistas, junto 
 ## 6. Repositorio
 ## 7. APK Actualizado
 ## 8. Readme
-## 9. Retrospectiva
+## 9. Actas de reunión
+* [Acta reunión Sprint 2 - Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQBfvkZQ6PmeQZ__BJuYTLQlAZSvzLR0zahf3NZJ2aYc4Zg?e=OBpnEj)
+* [Acta reunión Sprint 2 (Seguimiento) - Semana 2 ](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCgfA9qVmgaQ6514d3xeNZaASf5tENk3cSyoMlJJmOQg0s?e=y39O4Z)
+
+## 10. Retrospectiva
