@@ -105,9 +105,9 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 #### 8.2.3 Diagrama de Clases
 <img width="922" height="609" alt="Diagrama de Clases HU03" src="https://github.com/user-attachments/assets/f4ecbde8-7f2f-4cb2-b2b5-9777ab258055" />
 
-# **Detalle Arquitectónico por Historias de Usuario \- Sprint 2 (Actualizado)**
+# **Detalle Arquitectónico por Historias de Usuario \- Sprint 2**
 
-Esta sección detalla la arquitectura específica para las historias de usuario desarrolladas durante el Sprint 2, siguiendo de cerca el patrón MVVM, la inyección de repositorios y la estructura por *features*. Los diagramas están generados en sintaxis de Mermaid para facilitar su integración directa en la Wiki de GitHub.
+Esta sección detalla la arquitectura específica para las historias de usuario desarrolladas durante el Sprint 2, siguiendo de cerca el patrón MVVM, la inyección de repositorios y la estructura por *features*. 
 
 ## **8.3 HU02 Consultar detalle de un álbum**
 
