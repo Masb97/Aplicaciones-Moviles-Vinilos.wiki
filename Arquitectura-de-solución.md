@@ -111,7 +111,7 @@ Esta sección detalla la arquitectura específica para las historias de usuario 
 
 ## **8.3 HU02 Consultar detalle de un álbum**
 
-Esta historia de usuario se encarga de mostrar la información detallada de un álbum en particular, reutilizando la conexión a la API existente y aislando la lógica en un ViewModel específico.
+**Objetivo:** Ver la información profunda (tracks, fecha de lanzamiento, descripción) de un álbum específico.
 
 ### **8.3.1 Diagrama de Componentes**
 
