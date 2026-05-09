@@ -348,26 +348,5 @@ flowchart TD
 
 
 ### **8.5.3 Diagrama de Clases**
-```mermaid
-classDiagram
-    class CollectorListFragment {
-        -viewModel: CollectorViewModel
-        -adapter: CollectorAdapter
-    }
-    class CollectorViewModel {
-        -repository: CollectorRepository
-        +collectors: LiveData~List~Collector~~
-        +refreshData()
-    }
-    class CollectorRepository {
-        <<interface>>
-        +getCollectors(): List~Collector~
-    }
-    class CollectorRepositoryImpl {
-        -apiService: ApiService
-        +getCollectors(): List~Collector~
-    }
-    CollectorListFragment ..> CollectorViewModel : observa
-    CollectorViewModel --> CollectorRepository : usa
-    CollectorRepositoryImpl ..|> CollectorRepository : implementa
-```
+<img width="5588" height="2651" alt="Blank diagram - Page 1 (2)" src="https://github.com/user-attachments/assets/41459702-4f75-4702-a596-d10ea33102b7" />
+
