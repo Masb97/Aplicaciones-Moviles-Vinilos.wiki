@@ -105,3 +105,13 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 #### 8.2.3 Diagrama de Clases
 <img width="922" height="609" alt="Diagrama de Clases HU03" src="https://github.com/user-attachments/assets/f4ecbde8-7f2f-4cb2-b2b5-9777ab258055" />
 
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
