@@ -8,7 +8,7 @@ Implementar funcionalidades de consulta detallada de álbumes y artistas, junto 
 * [HU05: Consultar listado de coleccionistas](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267608&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C6)
 
 ## 3. Documentación Diseño / Arquitectura
-* [Detalle Arquitectónico por Historias de Usuario][(https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#8-detalle-arquitect%C3%B3nico-por-historias-de-usuario)](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)]
+* [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)
 ## 4. Estrategia de pruebas
 ## 5. Artefactos de pruebas
 ## 6. Repositorio
