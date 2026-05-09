@@ -105,13 +105,269 @@ Permite al usuario visualizar el listado de artistas registrados en el sistema.
 #### 8.2.3 Diagrama de Clases
 <img width="922" height="609" alt="Diagrama de Clases HU03" src="https://github.com/user-attachments/assets/f4ecbde8-7f2f-4cb2-b2b5-9777ab258055" />
 
-Here is a simple flow chart:
+# **Detalle Arquitectónico por Historias de Usuario \- Sprint 2 (Actualizado)**
+
+Esta sección detalla la arquitectura específica para las historias de usuario desarrolladas durante el Sprint 2, siguiendo de cerca el patrón MVVM, la inyección de repositorios y la estructura por *features*. Los diagramas están generados en sintaxis de Mermaid para facilitar su integración directa en la Wiki de GitHub.
+
+## **8.3 HU02 Consultar detalle de un álbum**
+
+Esta historia de usuario se encarga de mostrar la información detallada de un álbum en particular, reutilizando la conexión a la API existente y aislando la lógica en un ViewModel específico.
+
+### **8.3.1 Diagrama de Componentes**
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+graph TD
+    subgraph View [Capa de Vista]
+        ADF[AlbumDetailFragment]
+    end
+    subgraph ViewModel [Capa de Presentación]
+        ADVM[AlbumDetailViewModel]
+    end
+    subgraph Model [Capa de Datos]
+        ARI[AlbumRepositoryImpl]
+        AS[ApiService : ServiceAdapter]
+    end
+
+    ADF -- Observa UiState --> ADVM
+    ADVM -- Llama suspend fun(id) --> ARI
+    ARI -- Petición GET /albums/{id} --> AS
 ```
 
+### **8.3.2 Diagrama de Paquetes**
+```mermaid
+flowchart TD
+    subgraph com.movilesuniandes.vinilos
+        
+        subgraph core
+            subgraph remote [core.remote]
+                ApiService
+                RetrofitClient
+            end
+        end
+        
+        subgraph features
+            subgraph albums [features.albums]
+                
+                subgraph albums.view [view]
+                    AlbumDetailFragment
+                end
+                
+                subgraph albums.viewmodel [viewmodel]
+                    AlbumDetailViewModel
+                end
+                
+                subgraph albums.model [model]
+                    AlbumRepositoryImpl
+                    AlbumRepository
+                    Album
+                end
+                
+                albums.view -. "usa" .-> albums.viewmodel
+                albums.viewmodel -. "usa" .-> albums.model
+            end
+        end
+        
+        albums.model -. "consume" .-> remote
+    end
+```
+### **8.3.3 Diagrama de Clases**
+
+```mermaid
+classDiagram
+    class AlbumDetailFragment {
+        -viewModel: AlbumDetailViewModel
+        +onViewCreated()
+        -bindAlbum(album: Album)
+    }
+    class AlbumDetailViewModel {
+        -repository: AlbumRepository
+        +uiState: LiveData~AlbumDetailUiState~
+        +loadAlbumDetail()
+    }
+    class AlbumRepository {
+        <<interface>>
+        +getAlbumDetail(id: Int): Album
+    }
+    class AlbumRepositoryImpl {
+        -apiService: ApiService
+        +getAlbumDetail(id: Int): Album
+    }
+    AlbumDetailFragment ..> AlbumDetailViewModel : observa
+    AlbumDetailViewModel --> AlbumRepository : usa
+    AlbumRepositoryImpl ..|> AlbumRepository : implementa
+```
+## **8.4 HU04 Consultar detalle de un artista**
+
+**Objetivo:** Mostrar información detallada de un artista o banda, incluyendo sus fechas de creación/nacimiento.
+
+### **8.4.1 Diagrama de Componentes**
+```mermaid
+graph TD
+    subgraph View [Capa de Vista]
+        ArDF[ArtistDetailFragment]
+    end
+    subgraph ViewModel [Capa de Presentación]
+        ArDVM[ArtistDetailViewModel]
+    end
+    subgraph Model [Capa de Datos]
+        ArRI[ArtistRepositoryImpl]
+        AS[ApiService : ServiceAdapter]
+    end
+
+    ArDF -- Observa UiState --> ArDVM
+    ArDVM -- Llama suspend fun(id, kind) --> ArRI
+    ArRI -- Petición GET /musicians/{id} o /bands/{id} --> AS
+```
+### **8.4.2 Diagrama de Paquetes**
+```mermaid
+flowchart TD
+    subgraph com.movilesuniandes.vinilos
+        
+        subgraph core
+            subgraph remote [core.remote]
+                ApiService
+                RetrofitClient
+            end
+        end
+        
+        subgraph features
+            subgraph artists [features.artists]
+                
+                subgraph artists.view [view]
+                    ArtistDetailFragment
+                end
+                
+                subgraph artists.viewmodel [viewmodel]
+                    ArtistDetailViewModel
+                end
+                
+                subgraph artists.model [model]
+                    ArtistRepositoryImpl
+                    ArtistRepository
+                    Artist
+                end
+                
+                artists.view -. "usa" .-> artists.viewmodel
+                artists.viewmodel -. "usa" .-> artists.model
+            end
+        end
+        
+        artists.model -. "consume" .-> remote
+    end
+```
+
+### **8.4.3 Diagrama de Clases**
+```mermaid
+classDiagram
+    class ArtistDetailFragment {
+        -viewModel: ArtistDetailViewModel
+        +onViewCreated()
+    }
+    class ArtistDetailViewModel {
+        -repository: ArtistRepository
+        +uiState: LiveData~ArtistDetailUiState~
+        +loadArtistDetail()
+    }
+    class ArtistRepository {
+        <<interface>>
+        +getArtistDetail(id: Int, kind: ArtistKind): Artist
+    }
+    class ArtistRepositoryImpl {
+        -apiService: ApiService
+        +getArtistDetail(id: Int, kind: ArtistKind): Artist
+    }
+    ArtistDetailFragment ..> ArtistDetailViewModel : observa
+    ArtistDetailViewModel --> ArtistRepository : usa
+    ArtistRepositoryImpl ..|> ArtistRepository : implementa
+```
+
+## **8.5 HU05 Consultar listado de coleccionistas**
+
+**Objetivo:** Listar los usuarios que son coleccionistas de vinilos.
+
+### **8.5.1 Diagrama de Componentes**
+```mermaid
+graph TD
+    subgraph View [Capa de Vista]
+        CLF[CollectorListFragment]
+        CA[CollectorAdapter]
+    end
+    subgraph ViewModel [Capa de Presentación]
+        CVM[CollectorViewModel]
+    end
+    subgraph Model [Capa de Datos]
+        CRI[CollectorRepositoryImpl]
+        AS[ApiService : ServiceAdapter]
+    end
+
+    CLF -- Observa LiveData --> CVM
+    CLF -- Pasa datos --> CA
+    CVM -- Llama suspend fun --> CRI
+    CRI -- Petición GET /collectors --> AS
+```
+
+### **8.5.2 Diagrama de Paquetes**
+
+```mermaid
+flowchart TD
+    subgraph com.movilesuniandes.vinilos
+        
+        subgraph core
+            subgraph remote [core.remote]
+                ApiService
+                RetrofitClient
+            end
+        end
+        
+        subgraph features
+            subgraph collector [features.collector]
+                
+                subgraph collector.view [view]
+                    CollectorListFragment
+                    CollectorAdapter
+                end
+                
+                subgraph collector.viewmodel [viewmodel]
+                    CollectorViewModel
+                end
+                
+                subgraph collector.model [model]
+                    CollectorRepositoryImpl
+                    CollectorRepository
+                    Collector
+                end
+                
+                collector.view -. "usa" .-> collector.viewmodel
+                collector.viewmodel -. "usa" .-> collector.model
+            end
+        end
+        
+        collector.model -. "consume" .-> remote
+    end
+```
+
+
+### **8.5.3 Diagrama de Clases**
+```mermaid
+classDiagram
+    class CollectorListFragment {
+        -viewModel: CollectorViewModel
+        -adapter: CollectorAdapter
+    }
+    class CollectorViewModel {
+        -repository: CollectorRepository
+        +collectors: LiveData~List~Collector~~
+        +refreshData()
+    }
+    class CollectorRepository {
+        <<interface>>
+        +getCollectors(): List~Collector~
+    }
+    class CollectorRepositoryImpl {
+        -apiService: ApiService
+        +getCollectors(): List~Collector~
+    }
+    CollectorListFragment ..> CollectorViewModel : observa
+    CollectorViewModel --> CollectorRepository : usa
+    CollectorRepositoryImpl ..|> CollectorRepository : implementa
+```
