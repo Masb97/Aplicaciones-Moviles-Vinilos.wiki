@@ -348,5 +348,5 @@ flowchart TD
 
 
 ### **8.5.3 Diagrama de Clases**
-<img width="5588" height="2651" alt="Blank diagram - Page 1 (2)" src="https://github.com/user-attachments/assets/41459702-4f75-4702-a596-d10ea33102b7" />
+<img width="442" height="322" alt="Blank diagram - Page 1 (2)" src="https://github.com/user-attachments/assets/41459702-4f75-4702-a596-d10ea33102b7" />
 
