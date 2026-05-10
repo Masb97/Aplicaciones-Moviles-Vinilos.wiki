@@ -36,7 +36,14 @@
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
 [2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#2-hu-seleccionadas)  
-[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)  
+[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)
+[4. Estrategia de pruebas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#4-estrategia-de-pruebas)  
+[5. Artefactos de prueba](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#5-artefactos-de-pruebas)  
+[6. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#6-repositorio)  
+[7. APK actualizado](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#7-apk-actualizado)  
+[8. Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#8-readme)  
+[9. Actas de Reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#9-actas-de-reuni%C3%B3n)  
+[10. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#10-retrospectiva)  
 
 ### [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
 
