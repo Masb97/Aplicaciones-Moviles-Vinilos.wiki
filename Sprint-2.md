@@ -10,6 +10,7 @@ Implementar funcionalidades de consulta detallada de álbumes y artistas, junto 
 ## 3. Documentación Diseño / Arquitectura
 * [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)
 ## 4. Estrategia de pruebas
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 2. [Estrategia de pruebas - sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQCrQ1r4hfLZQJ0PiSTRaisPAZgru7wp7dXCfGTEO4oitps?e=N3LqTr)
 ## 5. Artefactos de pruebas
 ## 6. Repositorio
 ## 7. APK Actualizado
