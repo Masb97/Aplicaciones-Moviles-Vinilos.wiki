@@ -14,6 +14,12 @@ Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 2. [
 ## 5. Artefactos de pruebas
 
 ## 6. Repositorio
+Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
+
+* main / releases para versiones liberables
+* develop para integración
+* feature/ para implementación de funcionalidades
+
 ## 7. APK Actualizado
 ## 8. Readme
 ## 9. Actas de reunión
