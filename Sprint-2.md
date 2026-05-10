@@ -27,3 +27,16 @@ Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles
 * [Acta reunión Sprint 2 (Seguimiento) - Semana 2 ](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCgfA9qVmgaQ6514d3xeNZaASf5tENk3cSyoMlJJmOQg0s)
 
 ## 10. Retrospectiva
+Se hizo retrospectiva por medio de la metodología estrella de mar [Estrella de mar](https://miro.com/welcomeonboard/Y0xjR3l6QVpYQ2RXQW9RWnV3N1VxTlJRTVVlZEpORko4amRHSFRDUEFkQUJDUzFjTm5KajN4dFZEd2dUQk5XRTVlckJSUU9Lbm5Na3g0dmluaXVDdEhwVHBXNEJ0Sll5R3pQMEtSMjI3UytxU0podGVwcTIyVFVHN01Iamkzc3JzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=337369090943)
+
+¿Qué hicimos bien?
+Durante el Sprint 2 logramos una comunicación efectiva para la distribución y seguimiento de tareas: cada integrante tenía claridad sobre sus responsabilidades y notificaba al equipo al terminar, lo que permitió tomar nuevas tareas de forma fluida. Adicionalmente, mantuvimos un ritmo de trabajo continuo a lo largo del sprint en lugar de concentrar el esfuerzo al final, lo que nos dio margen para probar, iterar y mejorar el desarrollo con mayor calidad.
+
+¿Qué debemos mejorar?
+
+Identificamos dos oportunidades de mejora principales. Por un lado, nos faltó mayor organización en torno a la documentación y la definición de pruebas antes de iniciar el desarrollo; trabajar sin esta base previa expone al proyecto a errores que podrían evitarse con una planificación más rigurosa. Por otro lado, debemos mejorar la comunicación sobre las pruebas que cada persona está ejecutando, ya que en este sprint hubo casos en que dos integrantes trabajaron sobre las mismas pruebas en paralelo, generando conflictos a la hora de revisar el proyecto.
+
+¿Qué vamos a incorporar?
+
+Realizar una reunión estructurada al inicio de cada semana para estimar el esfuerzo de cada tarea y distribuirlo de forma equitativa entre los integrantes del equipo.
+Incorporar una reunión de seguimiento a mitad de semana para revisar el progreso, identificar bloqueos y, de ser necesario, reasignar tareas o reforzarlas con más personas.
