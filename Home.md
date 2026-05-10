@@ -36,6 +36,7 @@
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
 [2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#2-hu-seleccionadas)  
+[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#3-documentaci%C3%B3n-dise%C3%B1o--arquitectura)  
 
 ### [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
 
