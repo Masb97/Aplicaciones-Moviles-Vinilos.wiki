@@ -21,6 +21,9 @@ Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles
 * feature/ para implementación de funcionalidades
 
 ## 7. APK Actualizado
+A continuación, una versión funcional de la aplicación está disponible para descarga.
+
+[Descargar APK](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/tree/main/app/release/app-release.apk)
 ## 8. Readme
 ## 9. Actas de reunión
 * [Acta reunión Sprint 2 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQBfvkZQ6PmeQZ__BJuYTLQlAZSvzLR0zahf3NZJ2aYc4Zg?e=OBpnEj)
