@@ -11,7 +11,7 @@
 
 [1. Contexto del proyecto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#1-contexto-del-proyecto)   
 [2. Alcance inicial del producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#2-alcance-inicial-del-producto)   
-[3. Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)   
+[3. Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)    
 [4. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#4-repositorio)   
 [5. Backlog / Planeación](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#5-backlog--planeaci%C3%B3n)  
 [5.1 Backlog de Producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto)  
