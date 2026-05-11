@@ -34,7 +34,8 @@
 [10. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-1#10-retrospectiva)
 ### [Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2)
 
-Se modifica el home debido a que el link de la estrategia de pruebas fue incorrecto, igualmente se ve en el documento que si fecha es anterior al deadline, y se modifica el home para que no se vea modificado la wiki de sprint 2 Link correcto estrategia de pruebas: [estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQBMx7pSsty2RbRTZb_K4tLcAYwc3ak25NZKvln7tXuR03w?e=zZEbzD)
+Se modifica el home debido a que el link de la estrategia de pruebas fue incorrecto, igualmente se ve en el documento que si fecha es anterior al deadline, y se modifica el home para que no se vea modificado la wiki de sprint 2.  
+Link correcto estrategia de pruebas: [estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQBMx7pSsty2RbRTZb_K4tLcAYwc3ak25NZKvln7tXuR03w?e=zZEbzD)
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
 [2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#2-hu-seleccionadas)  
