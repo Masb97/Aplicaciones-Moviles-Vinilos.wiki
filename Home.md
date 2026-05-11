@@ -11,7 +11,7 @@
 
 [1. Contexto del proyecto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#1-contexto-del-proyecto)   
 [2. Alcance inicial del producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#2-alcance-inicial-del-producto)   
-[3. Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)    
+[3. Reglas de trabajo](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Reglas-de-trabajo)
 [4. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#4-repositorio)   
 [5. Backlog / Planeación](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Inception#5-backlog--planeaci%C3%B3n)  
 [5.1 Backlog de Producto](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Backlog-de-producto)  
@@ -38,7 +38,7 @@ Se modifica el home debido a que el link de la estrategia de pruebas fue incorre
 
 [1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#1-objetivo-del-sprint)  
 [2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#2-hu-seleccionadas)  
-[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)
+[3. Documento de arquitectura](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)  
 [4. Estrategia de pruebas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#4-estrategia-de-pruebas)  
 [5. Artefactos de prueba](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#5-artefactos-de-pruebas)  
 [6. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-2#6-repositorio)  
