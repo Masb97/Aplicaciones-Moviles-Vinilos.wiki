@@ -50,5 +50,6 @@ Link correcto estrategia de pruebas: [estrategia de pruebas](https://uniandes-my
 
 ### [Sprint 3](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3)
 
-[1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#1-objetivo-del-sprint)  
-[2. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#2-hu-seleccionadas)  
+[1. Objetivo del sprint](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#1-objetivo-del-sprint)
+[2. Revisión de velocidad - BurnDown Chart Sprint 2](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#2-revisi%C3%B3n-de-velocidad---burndown-chart-sprint-2)    
+[3. HU seleccionadas](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#2-hu-seleccionadas)  
