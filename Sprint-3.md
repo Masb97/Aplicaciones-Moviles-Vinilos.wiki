@@ -5,7 +5,7 @@ Implementar funcionalidades de detalle de coleccionistas, creación de álbumes 
 
 El equipo completó el 100% de los puntos comprometidos para el sprint 2, cumpliendo con la meta establecida en la planeación. Sin embargo, la distribución del trabajo no fue uniforme: 
 
-<img width="997" height="597" alt="BurnDown Chart Sprint 2" src="https://github.com/user-attachments/assets/2394c73c-1c63-46e9-a9fc-022ca1f6435d" />
+<img width="697" height="397" alt="BurnDown Chart Sprint 2" src="https://github.com/user-attachments/assets/2394c73c-1c63-46e9-a9fc-022ca1f6435d" />
 
 * Durante la primera semana se entregaron 4 de los 13 puntos (31%), quedando por encima de la línea ideal, lo que indica una carga de trabajo concentrada en la segunda semana. 
 
