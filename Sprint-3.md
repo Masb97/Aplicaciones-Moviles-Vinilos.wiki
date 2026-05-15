@@ -1,7 +1,13 @@
 ## 1. Objetivo del sprint
 Implementar funcionalidades de detalle de coleccionistas, creación de álbumes y gestión de artistas favoritos.
 
-## 2. Revisión de velocidad - BurnDown Chart Sprint 2
+## 2. Reflexión de la estimación del Sprint 2
+
+El equipo logró ejecutar el 100% de los puntos comprometidos para el sprint 2, cerrando las tres historias de usuario en su totalidad. La estimación inicial resultó acertada en términos de alcance: ninguna historia requirió re-estimación ni fue descartada durante el sprint.
+
+Sin embargo, el análisis de la distribución semanal revela una inconsistencia entre la estimación y el ritmo de ejecución real. Con 13 puntos distribuidos en dos semanas, la velocidad esperada era de aproximadamente 6-7 puntos por semana. En la práctica, el equipo completó únicamente 4 puntos durante la primera semana (HU05 completa + avance parcial), concentrando los 9 puntos restantes en la segunda semana.
+
+## 3. Revisión de velocidad - BurnDown Chart Sprint 2
 
 El equipo completó el 100% de los puntos comprometidos para el sprint 2, cumpliendo con la meta establecida en la planeación. Sin embargo, la distribución del trabajo no fue uniforme: 
 
@@ -13,29 +19,29 @@ El equipo completó el 100% de los puntos comprometidos para el sprint 2, cumpli
 
 Si bien el resultado final fue satisfactorio, la acumulación de entregas en la segunda semana representa un riesgo para la calidad y genera presión innecesaria sobre el equipo. Para el sprint 3, el equipo se compromete a mantener un ritmo más constante, priorizando la integración temprana de funcionalidades para evitar cierres de sprint bajo presión.
 
-## 3. HU seleccionadas
+## 4. HU seleccionadas
 
 * [HU06: Consultar la información detallada de coleccionista](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267674&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C7)
 * [HU07: Crear un álbum](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267812&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C8)
 * [HU10: Agregar artistas favoritos](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267866&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C9)
 
-## 4. Documentación Diseño / Arquitectura
+## 5. Documentación Diseño / Arquitectura
 * [Arquitectura de solución](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n)
 * [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario-sprint-3)
 
-## 5. Estrategia de pruebas
-## 6. Artefactos de pruebas
-## 7. Repositorio
+## 6. Estrategia de pruebas
+## 7. Artefactos de pruebas
+## 8. Repositorio
 
-## 8. APK Actualizado
+## 9. APK Actualizado
 A continuación, una versión funcional de la aplicación está disponible para descarga.
 
 [Descargar APK](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/tree/main/app/release/app-release.apk)
 
-## 9. Readme
+## 10. Readme
 [Ver Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos#vinilos---aplicaciones-m%C3%B3viles-uniandes)
 
-## 10. Actas de reunión
+## 11. Actas de reunión
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
 
-## 11. Retrospectiva
+## 12. Retrospectiva
