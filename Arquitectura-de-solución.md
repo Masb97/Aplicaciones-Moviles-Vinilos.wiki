@@ -353,6 +353,11 @@ flowchart TD
 # **Detalle Arquitectónico por Historias de Usuario Sprint 3**
 Esta sección detalla la arquitectura específica para las historias de usuario desarrolladas durante el Sprint 3
 
-## **8.5 HU06: Consultar la información detallada de coleccionista**
+## **8.6 HU06: Consultar la información detallada de coleccionista**
 
-Hola
+#### 8.6.1 Diagrama de Componentes
+<img width="926" height="509" alt="Diagrama de Componentes HU06" src="https://github.com/user-attachments/assets/be2371a4-e6df-448b-8123-209b5314f7ef" />
+
+#### 8.6.2 Diagrama de Paquetes
+
+#### 8.6.3 Diagrama de Clases
