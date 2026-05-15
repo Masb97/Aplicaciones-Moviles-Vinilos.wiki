@@ -346,7 +346,13 @@ flowchart TD
     end
 ```
 
-
 ### **8.5.3 Diagrama de Clases**
 <img width="922" height="667" alt="Blank diagram - Page 1 (2)" src="https://github.com/user-attachments/assets/41459702-4f75-4702-a596-d10ea33102b7" />
 
+
+# **Detalle Arquitectónico por Historias de Usuario Sprint 3**
+Esta sección detalla la arquitectura específica para las historias de usuario desarrolladas durante el Sprint 3
+
+## **8.5 HU06: Consultar la información detallada de coleccionista**
+
+Hola
