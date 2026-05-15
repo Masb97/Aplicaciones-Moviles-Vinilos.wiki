@@ -1,20 +1,32 @@
 ## 1. Objetivo del sprint
 Implementar funcionalidades de detalle de coleccionistas, creación de álbumes y gestión de artistas favoritos.
 
-## 2. HU seleccionadas
+## 2. Revisión de velocidad - BurnDown Chart Sprint 2
+
+El equipo completó el 100% de los puntos comprometidos para el sprint 2, cumpliendo con la meta establecida en la planeación. Sin embargo, la distribución del trabajo no fue uniforme: 
+
+<img width="997" height="597" alt="BurnDown Chart Sprint 2" src="https://github.com/user-attachments/assets/2394c73c-1c63-46e9-a9fc-022ca1f6435d" />
+
+* Durante la primera semana se entregaron 4 de los 13 puntos (31%), quedando por encima de la línea ideal, lo que indica una carga de trabajo concentrada en la segunda semana. 
+
+* En la semana 2 el equipo aceleró el ritmo completando los 9 puntos restantes (69%), logrando cerrar el sprint en cero.
+
+Si bien el resultado final fue satisfactorio, la acumulación de entregas en la segunda semana representa un riesgo para la calidad y genera presión innecesaria sobre el equipo. Para el sprint 3, el equipo se compromete a mantener un ritmo más constante, priorizando la integración temprana de funcionalidades para evitar cierres de sprint bajo presión.
+
+## 3. HU seleccionadas
 
 * [HU06: Consultar la información detallada de coleccionista](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267674&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C7)
 * [HU07: Crear un álbum](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267812&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C8)
 * [HU10: Agregar artistas favoritos](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267866&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C9)
 
-## 3. Documentación Diseño / Arquitectura
-## 4. Estrategia de pruebas
-## 5. Artefactos de pruebas
-## 6. Repositorio
-## 7. APK Actualizado
-## 8. Readme
+## 4. Documentación Diseño / Arquitectura
+## 5. Estrategia de pruebas
+## 6. Artefactos de pruebas
+## 7. Repositorio
+## 8. APK Actualizado
+## 9. Readme
 
-## 9. Actas de reunión
+## 10. Actas de reunión
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
 
-## 10. Retrospectiva
+## 11. Retrospectiva
