@@ -20,6 +20,9 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 * [HU10: Agregar artistas favoritos](https://github.com/users/Masb97/projects/2/views/1?pane=issue&itemId=170267866&issue=Masb97%7CAplicaciones-Moviles-Vinilos%7C9)
 
 ## 4. Documentación Diseño / Arquitectura
+* [Arquitectura de solución](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n)
+* [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#8-detalle-arquitect%C3%B3nico-por-historias-de-usuario)
+
 ## 5. Estrategia de pruebas
 ## 6. Artefactos de pruebas
 ## 7. Repositorio
