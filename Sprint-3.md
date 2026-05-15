@@ -23,8 +23,14 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 ## 5. Estrategia de pruebas
 ## 6. Artefactos de pruebas
 ## 7. Repositorio
+
 ## 8. APK Actualizado
+A continuación, una versión funcional de la aplicación está disponible para descarga.
+
+[Descargar APK](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/tree/main/app/release/app-release.apk)
+
 ## 9. Readme
+[Ver Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos#vinilos---aplicaciones-m%C3%B3viles-uniandes)
 
 ## 10. Actas de reunión
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
