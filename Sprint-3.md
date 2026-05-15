@@ -21,7 +21,7 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 
 ## 4. Documentación Diseño / Arquitectura
 * [Arquitectura de solución](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n)
-* [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#8-detalle-arquitect%C3%B3nico-por-historias-de-usuario)
+* [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario-sprint-3)
 
 ## 5. Estrategia de pruebas
 ## 6. Artefactos de pruebas
