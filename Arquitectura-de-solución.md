@@ -362,3 +362,4 @@ Esta sección detalla la arquitectura específica para las historias de usuario 
 <img width="907" height="769" alt="Diagrama de Paquetes HU06" src="https://github.com/user-attachments/assets/33a7ea35-4331-4475-ae55-609fb424d370" />
 
 #### 8.6.3 Diagrama de Clases
+<img width="935" height="632" alt="Screenshot 2026-05-15 at 6 39 18 PM" src="https://github.com/user-attachments/assets/29c21733-68ef-470a-a3cd-df4ace3ff4a3" />
