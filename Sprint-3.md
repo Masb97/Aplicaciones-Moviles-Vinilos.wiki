@@ -7,9 +7,15 @@ El equipo logró ejecutar el 100% de los puntos comprometidos para el sprint 2, 
 
 Sin embargo, el análisis de la distribución semanal revela una inconsistencia entre la estimación y el ritmo de ejecución real. Con 13 puntos distribuidos en dos semanas, la velocidad esperada era de aproximadamente 6-7 puntos por semana. En la práctica, el equipo completó únicamente 4 puntos durante la primera semana (HU05 completa + avance parcial), concentrando los 9 puntos restantes en la segunda semana.
 
+La estimación en puntos fue correcta — el equipo tiene capacidad para entregar 13 puntos en dos semanas. El área de mejora no está en cuánto se estima sino en cómo se distribuye y secuencia el trabajo dentro del sprint. Para la iteración 3, el equipo se compromete a:
+
+* Definir el diseño arquitectónico al inicio del sprint antes de cualquier implementación
+* Completar al menos el 50% de los puntos comprometidos durante la primera semana
+* Validar artefactos de entrega de forma continua y no al cierre del sprint
+
 ## 3. Revisión de velocidad - BurnDown Chart Sprint 2
 
-El equipo completó el 100% de los puntos comprometidos para el sprint 2, cumpliendo con la meta establecida en la planeación. Sin embargo, la distribución del trabajo no fue uniforme: 
+El equipo completó puntos comprometidos para el sprint 2, cumpliendo con la meta establecida en la planeación. Sin embargo, la distribución del trabajo no fue uniforme: 
 
 <img width="697" height="397" alt="BurnDown Chart Sprint 2" src="https://github.com/user-attachments/assets/2394c73c-1c63-46e9-a9fc-022ca1f6435d" />
 
