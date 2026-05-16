@@ -23,7 +23,7 @@ El equipo completó puntos comprometidos para el sprint 2, cumpliendo con la met
 
 * En la semana 2 el equipo aceleró el ritmo completando los 9 puntos restantes (69%), logrando cerrar el sprint en cero.
 
-Si bien el resultado final fue satisfactorio, la acumulación de entregas en la segunda semana representa un riesgo para la calidad y genera presión innecesaria sobre el equipo. Para el sprint 3, el equipo se compromete a mantener un ritmo más constante, priorizando la integración temprana de funcionalidades para evitar cierres de sprint bajo presión.
+Si bien el resultado final fue satisfactorio, la acumulación de entregas en la segunda semana representa un riesgo para la calidad y genera presión innecesaria sobre el equipo.
 
 ## 4. HU seleccionadas
 
