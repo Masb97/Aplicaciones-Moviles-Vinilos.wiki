@@ -62,7 +62,7 @@ Link correcto estrategia de pruebas: [estrategia de pruebas](https://uniandes-my
 [10. Perfilamiento de la app](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#10-reporte-del-perfilamiento-de-la-app)  
 [11. Reporte de accesibilidad](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#11-reporte-de-an%C3%A1lisis-de-accesibilidad-de-la-app)  
 [12. Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#12-repositorio)  
-[13. APK actualizado](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#13-apk-actualizado  
+[13. APK actualizado](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#13-apk-actualizado)  
 [14. Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#14-readme)  
 [15. Actas de reunión](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#15-actas-de-reuni%C3%B3n)
 [16. Retrospectiva](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#16-retrospectiva)
