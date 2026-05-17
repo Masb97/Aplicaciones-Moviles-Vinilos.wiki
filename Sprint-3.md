@@ -38,7 +38,7 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 ## 6. Estrategia de pruebas
 ## 7. Artefactos de pruebas
 ## 8. Micro-optimizaciones realizadas
-## 9. prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
+## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 ## 10. Reporte del perfilamiento de la app
 ## 11. Reporte de análisis de accesibilidad de la app
 ## 12. Repositorio
