@@ -56,4 +56,19 @@ A continuación, una versión funcional de la aplicación está disponible para 
 
 ## 16. Retrospectiva
 ### Retrospectiva Sprint 2
+Se hizo retrospectiva por medio de la metodología estrella de mar [Estrella de mar](https://miro.com/welcomeonboard/Y0xjR3l6QVpYQ2RXQW9RWnV3N1VxTlJRTVVlZEpORko4amRHSFRDUEFkQUJDUzFjTm5KajN4dFZEd2dUQk5XRTVlckJSUU9Lbm5Na3g0dmluaXVDdEhwVHBXNEJ0Sll5R3pQMEtSMjI3Uy9IY0NiZm1tMWs4QW5tSk9MUEF5YmpnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=409405721262)
+
+## ¿Qué hicimos bien?
+
+Durante el sprint el equipo mantuvo una comunicación fluida y constante, lo que permitió resolver dudas, desbloquear tareas de forma oportuna y avanzar de manera coordinada. Además, la integración de código se realizó de forma ordenada y sin conflictos mayores, evidenciando un buen uso de GitFlow, manejo adecuado de ramas y disciplina en la creación y revisión de Pull Requests.
+
+## ¿Por mejorar?
+
+Durante el sprint identificamos que el orden de ejecución no fue el más adecuado, ya que se priorizó la implementación antes de tener completamente definido el diseño arquitectónico. Esto generó reprocesos y algunas decisiones técnicas tuvieron que ser revisadas durante el desarrollo. Adicionalmente, la validación de los artefactos de entrega, URLs y estrategia de pruebas no se realizó con suficiente anticipación, lo que ocasionó errores al momento de la entrega final. También se evidenció que, aunque la aplicación aplica buenas prácticas para evitar ANRs, aún hay oportunidades de mejora en el uso de dispatchers para llamadas de red y en la incorporación de microoptimizaciones.
+
+## ¿Qué vamos a incluir?
+
+- Iniciar el sprint con la definición del diseño arquitectónico antes de comenzar la implementación, para asegurar que el desarrollo sea coherente con la arquitectura desde el inicio.
+- Validar con mayor anticipación los artefactos de entrega, URLs, evidencias y estrategia de pruebas, evitando cierres de sprint bajo presión.
+- Revisar el uso de dispatchers en llamadas de red y considerar microoptimizaciones que mejoren el desempeño general de la aplicación.
 ### Retrospectiva Sprint 3
