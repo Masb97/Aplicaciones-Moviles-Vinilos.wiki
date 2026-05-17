@@ -34,7 +34,7 @@ A continuación, una versión funcional de la aplicación está disponible para 
 Se hizo retrospectiva por medio de la metodología estrella de mar [Estrella de mar](https://miro.com/welcomeonboard/Y0xjR3l6QVpYQ2RXQW9RWnV3N1VxTlJRTVVlZEpORko4amRHSFRDUEFkQUJDUzFjTm5KajN4dFZEd2dUQk5XRTVlckJSUU9Lbm5Na3g0dmluaXVDdEhwVHBXNEJ0Sll5R3pQMEtSMjI3UytxU0podGVwcTIyVFVHN01Iamkzc3JzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=337369090943)
 
 ¿Qué hicimos bien?
-Durante el Sprint 2 logramos una comunicación efectiva para la distribución y seguimiento de tareas: cada integrante tenía claridad sobre sus responsabilidades y notificaba al equipo al terminar, lo que permitió tomar nuevas tareas de forma fluida. Adicionalmente, mantuvimos un ritmo de trabajo continuo a lo largo del sprint en lugar de concentrar el esfuerzo al final, lo que nos dio margen para probar, iterar y mejorar el desarrollo con mayor calidad.
+Durante el Sprint 1 logramos una comunicación efectiva para la distribución y seguimiento de tareas: cada integrante tenía claridad sobre sus responsabilidades y notificaba al equipo al terminar, lo que permitió tomar nuevas tareas de forma fluida. Adicionalmente, mantuvimos un ritmo de trabajo continuo a lo largo del sprint en lugar de concentrar el esfuerzo al final, lo que nos dio margen para probar, iterar y mejorar el desarrollo con mayor calidad.
 
 ¿Qué debemos mejorar?
 
