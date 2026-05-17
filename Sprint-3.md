@@ -55,3 +55,5 @@ A continuación, una versión funcional de la aplicación está disponible para 
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
 
 ## 16. Retrospectiva
+### Retrospectiva Sprint 2
+### Retrospectiva Sprint 3
