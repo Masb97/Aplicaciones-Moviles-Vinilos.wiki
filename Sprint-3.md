@@ -42,7 +42,11 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 ## 10. Reporte del perfilamiento de la app
 ## 11. Reporte de análisis de accesibilidad de la app
 ## 12. Repositorio
+Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
 
+* main / releases para versiones liberables
+* develop para integración
+* feature/ para implementación de funcionalidades.
 ## 13. APK Actualizado
 A continuación, una versión funcional de la aplicación está disponible para descarga.
 
