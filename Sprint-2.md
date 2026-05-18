@@ -10,7 +10,7 @@ Implementar funcionalidades de consulta detallada de álbumes y artistas, junto 
 ## 3. Documentación Diseño / Arquitectura
 * [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario---sprint-2)
 ## 4. Estrategia de pruebas
-Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 2. [Estrategia de pruebas - Sprint 2](https://uniandes-my.sharepoint.com/personal/m_solerb_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fm%5Fsolerb%5Funiandes%5Fedu%5Fco%2FDocuments%2FCiclo%5F4%2FM%C3%B3viles%2FEstrategia%5Fpruebas%5FSprint%5F2%2Epdf&parent=%2Fpersonal%2Fm%5Fsolerb%5Funiandes%5Fedu%5Fco%2FDocuments%2FCiclo%5F4%2FM%C3%B3viles)
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 2. [Estrategia de pruebas - Sprint 2](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQBMx7pSsty2RbRTZb_K4tLcAYwc3ak25NZKvln7tXuR03w?e=zZEbzD)
 ## 5. Artefactos de pruebas
 Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 2 junto con sus evidencias. [Artefactos de pruebas - Sprint 2](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQA_rsMzzZHfSL0mkjo4lhRwAYueyLsDryfUhQu5ioXzwPU?e=Hd0xEs)
 ## 6. Repositorio
