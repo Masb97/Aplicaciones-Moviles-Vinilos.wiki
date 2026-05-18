@@ -36,7 +36,9 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 * [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario-sprint-3)
 
 ## 6. Estrategia de pruebas
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 3. [Estrategia de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQDxk6e5f2ZJRLGqcFxI2T7oAS8E09cuqBEJlcbxOXyQ8ao?e=p8oW6A)
 ## 7. Artefactos de pruebas
+Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 junto con sus evidencias. [Artefactos de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQA_rsMzzZHfSL0mkjo4lhRwAYueyLsDryfUhQu5ioXzwPU?e=Hd0xEs)
 ## 8. Micro-optimizaciones realizadas
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 ## 10. Reporte del perfilamiento de la app
