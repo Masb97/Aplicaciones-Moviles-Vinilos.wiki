@@ -40,6 +40,33 @@ Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 3. [
 ## 7. Artefactos de pruebas
 Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 junto con sus evidencias. [Artefactos de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQBQOAsd4Th7QoP7WWhkZmCVAcX-ZYbHStPlfJZL6S6J46c?e=odZGJl)
 ## 8. Micro-optimizaciones realizadas
+### Reporte Lint:
+<img width="852" height="568" alt="image" src="https://github.com/user-attachments/assets/655a4f6e-7d80-403b-b869-6d91d5a8b400" />
+### Resumen de cambios realizados
+
+- **Mejoramos la actualización de favoritos en la lista de artistas**  
+  Reemplazamos la llamada general que invalidaba todo el `RecyclerView` por una actualización dirigida únicamente a los ítems cuyo estado de favorito cambió. Con esto evitamos redraws innecesarios y mejoramos el rendimiento.  
+  **Archivo:** `ArtistAdapter.kt`
+
+- **Agregamos soporte de payloads en el Adapter**  
+  Añadimos soporte a `onBindViewHolder(..., payloads)` y una función `updateFavorite(...)` en el `ViewHolder` para actualizar únicamente la UI relacionada con el estado de favorito, como el icono, el color y la descripción accesible, cuando corresponde.  
+  **Archivo:** `ArtistAdapter.kt`
+
+- **Eliminamos un background redundante para evitar overdraw**  
+  Quitamos el atributo `android:background="@color/white"` del layout raíz de la pantalla de artistas, ya que el tema de la aplicación ya se encarga de pintar el fondo. Esto reduce la sobrecarga de dibujo u overdraw.  
+  **Archivo:** `fragment_artist_list.xml`
+
+- **Suprimimos la advertencia de vector muy largo en el logo**  
+  El vector del logo de la toolbar contiene una ruta muy grande. Decidimos no rasterizarlo ni simplificarlo para mantener la gráfica original, por lo que añadimos una supresión de Lint con `tools:ignore="VectorPath"` para silenciar la advertencia.  
+  **Archivo:** `ic_toolbar_logo.xml`
+
+- **Eliminamos un drawable no usado**  
+  Borramos el archivo `bg_filter_button.xml` porque no tenía referencias en el código fuente. Con esto eliminamos un recurso innecesario que generaba advertencias.  
+  **Archivo eliminado:** `app/src/main/res/drawable/bg_filter_button.xml`
+
+- **Eliminamos strings no usados**  
+  Quitamos varias entradas de `strings.xml` que la herramienta Lint marcaba como no usadas, incluyendo algunas relacionadas con la pantalla de creación y un subtítulo duplicado. Esto ayuda a mantener más limpios los recursos del proyecto.  
+  **Archivo:** `strings.xml`
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 ## 10. Reporte del perfilamiento de la app
 ## 11. Reporte de análisis de accesibilidad de la app
