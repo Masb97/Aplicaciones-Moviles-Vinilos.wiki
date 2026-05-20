@@ -81,6 +81,51 @@ Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 j
   Cambiamos `android:tint` por `app:tint` donde correspondía, cumpliendo la regla de AppCompat y evitando advertencias de compatibilidad en Lint.  
   **Archivos:** `fragment_create_album.xml`, `item_collector.xml`
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
+
+Este resumen reúne los cambios implementados en el proyecto relacionados con memoria, prevención de ANRs, accesibilidad, uso de dispatchers y micro-optimizaciones atendidas a partir de Lint.
+
+## Coroutines y Dispatchers
+
+Se usa `viewModelScope` en `AlbumCreateViewModel` para manejar las operaciones iniciadas desde el ViewModel, manteniendo la lógica asíncrona asociada a su ciclo de vida.
+
+Además, el acceso a red y disco se ejecuta con `withContext(Dispatchers.IO)` en el repositorio de álbumes, evitando que este trabajo se realice directamente en el hilo principal.
+
+## Validación de UI y manejo de errores
+
+En el formulario de creación de álbum se implementó validación por campo usando `TextInputLayout.error`, lo que permite mostrar errores directamente sobre el campo correspondiente.
+
+La validación principal se realiza desde `AlbumCreateViewModel`, donde se procesan reglas ligeras y se retorna un `ValidationError` para que la UI lo represente sin mezclar responsabilidades.
+
+## Memoria y gestión de recursos
+
+Para las listas se usa `ListAdapter` junto con `DiffUtil`, reduciendo actualizaciones innecesarias en el `RecyclerView` y minimizando rebinds.
+
+También se usa Coil para la carga de imágenes, aprovechando placeholders, manejo de error, crossfade, redimensionado y caché provistos por la librería.
+
+## Accesibilidad
+
+Se agregaron y ajustaron `contentDescription` y descripciones de acciones, por ejemplo en el toggle de favoritos y en imágenes relevantes del formulario.
+
+También se atendieron advertencias de accesibilidad reportadas por Lint, especialmente relacionadas con imágenes o elementos visuales sin descripción.
+
+## Estabilidad en pruebas
+
+Se añadieron helpers de Espresso como `waitForView()` para esperar vistas y reducir condiciones de carrera en pruebas E2E.
+
+También se implementó un matcher para validar errores en `TextInputLayout`, lo que permite comprobar correctamente los mensajes mostrados en formularios.
+
+Para evitar dependencias frágiles por reflection, se agregaron helpers públicos de prueba en `FavoritesStore`, como `setFavoritesForTest` y `clearFavoritesForTest`. Estos permiten preparar y limpiar el estado de favoritos de forma más controlada.
+
+Además, algunas pruebas limpian inputs y cierran el teclado antes de ejecutar acciones críticas, reduciendo flakiness en escenarios de formulario.
+
+## Micro-optimizaciones y limpieza detectada por Lint
+
+Se aplicaron correcciones relacionadas con accesibilidad, recursos e imports detectadas por Lint.
+
+También se mantuvo el trabajo de los observers de `LiveData` lo más ligero posible, usando `viewLifecycleOwner` y delegando operaciones de I/O a los repositorios.
+
+En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FAVORITE` para realizar actualizaciones parciales del estado de favorito, reduciendo redraws innecesarios.
+
 ## 10. Reporte del perfilamiento de la app
 ## 11. Reporte de análisis de accesibilidad de la app
 ## 12. Repositorio
