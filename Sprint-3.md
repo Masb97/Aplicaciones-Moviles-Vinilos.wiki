@@ -42,6 +42,7 @@ Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 j
 ## 8. Micro-optimizaciones realizadas
 ### Reporte Lint:
 <img width="852" height="568" alt="image" src="https://github.com/user-attachments/assets/655a4f6e-7d80-403b-b869-6d91d5a8b400" />
+
 ### Resumen de cambios realizados
 
 - **Mejoramos la actualización de favoritos en la lista de artistas**  
