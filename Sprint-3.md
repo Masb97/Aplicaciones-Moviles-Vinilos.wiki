@@ -68,6 +68,18 @@ Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 j
 - **Eliminamos strings no usados**  
   Quitamos varias entradas de `strings.xml` que la herramienta Lint marcaba como no usadas, incluyendo algunas relacionadas con la pantalla de creación y un subtítulo duplicado. Esto ayuda a mantener más limpios los recursos del proyecto.  
   **Archivo:** `strings.xml`
+
+- **Evitamos llamadas a APIs superiores al minSdk**  
+  Reemplazamos el uso de `java.time` por `Calendar` y `SimpleDateFormat` para evitar errores de Lint relacionados con el nivel mínimo de API, sin necesidad de activar desugaring. Este cambio aplica al parseo, comparación y generación de fechas.  
+  **Archivos:** `AlbumCreateViewModel.kt`, `CreateAlbumFragment.kt`
+
+- **Mejoramos la compatibilidad en la obtención de colores**  
+  Reemplazamos `resources.getColor(..., null)` por `ContextCompat.getColor(requireContext(), ...)` para evitar dependencias de API 23 y mantener compatibilidad con versiones anteriores.  
+  **Archivo:** `ArtistDetailFragment.kt`
+
+- **Usamos `app:tint` en lugar de `android:tint`**  
+  Cambiamos `android:tint` por `app:tint` donde correspondía, cumpliendo la regla de AppCompat y evitando advertencias de compatibilidad en Lint.  
+  **Archivos:** `fragment_create_album.xml`, `item_collector.xml`
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 ## 10. Reporte del perfilamiento de la app
 ## 11. Reporte de análisis de accesibilidad de la app
