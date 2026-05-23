@@ -38,7 +38,7 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 ## 6. Estrategia de pruebas
 Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 3. [Estrategia de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQDxk6e5f2ZJRLGqcFxI2T7oAS8E09cuqBEJlcbxOXyQ8ao?e=p8oW6A)
 ## 7. Artefactos de pruebas
-Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 junto con sus evidencias. [Artefactos de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQBQOAsd4Th7QoP7WWhkZmCVAcX-ZYbHStPlfJZL6S6J46c?e=odZGJl)
+Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 junto con sus evidencias. [Artefactos de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQALkqaKzO3RQKGZsPkSbwHQAYbe7NRA5XwWoBuimPYSGhs?e=65nTe5)
 ## 8. Micro-optimizaciones realizadas
 ### Reporte Lint:
 <img width="852" height="568" alt="image" src="https://github.com/user-attachments/assets/655a4f6e-7d80-403b-b869-6d91d5a8b400" />
