@@ -142,9 +142,8 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 
 ### App test de accesibilidad:
 
-[Imágen 1](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQB4vLavArQCQou5-wk7Cso5AZW9GrlR6qm-4cre_N145go?e=cJphSS)
-[Imágen 2](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQCp5mueo4V6RrvzKbNI_g5MAYqFFzdz0n7ck5Z-UsipTAk?e=SBh2Qf)
-[Imágen 3](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQDJLNAt1oV-RqUl_WXi1OepAXXtoqVMm2TRZXUh4Q-XUGc?e=rzuACg)
+[Reporte antes de cambios](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgC7Gv5Y_IB5RoYr1Q98JKR3AY-VEz_a5mOTcxuPsqQdlHM?e=5t14qP)
+[Reporte después de cambios](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQCp5mueo4V6RrvzKbNI_g5MAYqFFzdz0n7ck5Z-UsipTAk?e=SBh2Qf)
 
 ## 12. Repositorio
 Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
