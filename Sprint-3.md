@@ -128,10 +128,12 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 
 ## 10. Reporte del perfilamiento de la app
 ### CPU profiler
-<img width="1820" height="1020" alt="image" src="https://github.com/user-attachments/assets/0d7ed267-f64d-48cf-90af-d9726f0bf536" />
+<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/0d7ed267-f64d-48cf-90af-d9726f0bf536" />  
+
 ### Memory usage
-<img width="1820" height="1020" alt="image" src="https://github.com/user-attachments/assets/71b545fa-3917-418e-88df-a15d02d498c7" />
-<img width="1820" height="1020" alt="image" src="https://github.com/user-attachments/assets/932fee97-d6ce-495d-a11d-b3b4a874882b" />
+
+<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/71b545fa-3917-418e-88df-a15d02d498c7" />  
+<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/932fee97-d6ce-495d-a11d-b3b4a874882b" />  
 
 ## 11. Reporte de análisis de accesibilidad de la app
 ## 12. Repositorio
