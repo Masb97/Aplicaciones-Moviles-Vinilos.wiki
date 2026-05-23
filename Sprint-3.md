@@ -138,6 +138,10 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 ## 11. Reporte de análisis de accesibilidad de la app
 ### Reporte Lint accesibilidad
 <img width="1200" height="170" alt="image" src="https://github.com/user-attachments/assets/9160b10a-20b5-4cea-a433-6273ab1b9513" />
+### App test de accesibilidad:
+[Imágen 1](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQB4vLavArQCQou5-wk7Cso5AZW9GrlR6qm-4cre_N145go?e=cJphSS)
+[Imágen 2](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQCp5mueo4V6RrvzKbNI_g5MAYqFFzdz0n7ck5Z-UsipTAk?e=SBh2Qf)
+[Imágen 3](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQDJLNAt1oV-RqUl_WXi1OepAXXtoqVMm2TRZXUh4Q-XUGc?e=rzuACg)
 
 ## 12. Repositorio
 Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
