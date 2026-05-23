@@ -128,17 +128,20 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 
 ## 10. Reporte del perfilamiento de la app
 ### CPU profiler
-<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/0d7ed267-f64d-48cf-90af-d9726f0bf536" />  
+<img width="1820" height="500" alt="image" src="https://github.com/user-attachments/assets/0d7ed267-f64d-48cf-90af-d9726f0bf536" />  
 
 ### Memory usage
 
-<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/71b545fa-3917-418e-88df-a15d02d498c7" />  
-<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/932fee97-d6ce-495d-a11d-b3b4a874882b" />  
+<img width="1820" height="500" alt="image" src="https://github.com/user-attachments/assets/71b545fa-3917-418e-88df-a15d02d498c7" />  
+<img width="1820" height="500" alt="image" src="https://github.com/user-attachments/assets/932fee97-d6ce-495d-a11d-b3b4a874882b" />  
 
 ## 11. Reporte de análisis de accesibilidad de la app
 ### Reporte Lint accesibilidad
+
 <img width="1200" height="170" alt="image" src="https://github.com/user-attachments/assets/9160b10a-20b5-4cea-a433-6273ab1b9513" />
+
 ### App test de accesibilidad:
+
 [Imágen 1](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQB4vLavArQCQou5-wk7Cso5AZW9GrlR6qm-4cre_N145go?e=cJphSS)
 [Imágen 2](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQCp5mueo4V6RrvzKbNI_g5MAYqFFzdz0n7ck5Z-UsipTAk?e=SBh2Qf)
 [Imágen 3](https://uniandes-my.sharepoint.com/:i:/g/personal/m_solerb_uniandes_edu_co/IQDJLNAt1oV-RqUl_WXi1OepAXXtoqVMm2TRZXUh4Q-XUGc?e=rzuACg)
