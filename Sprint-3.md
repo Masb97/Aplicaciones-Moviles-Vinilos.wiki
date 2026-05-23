@@ -146,24 +146,25 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 [Reporte después de cambios-1](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgBEN5ElMtWkRJGytWwomzYeAZDUb-kFtzAw9osv0vhlzuY?e=RJzend)  
 [Reporte después de cambios-2](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgD8S0xSsLRvSbz6LfpXQaaZAZy5O1f_FZIZJqDUo1pPEtA?e=wjKIFm)
 
-## 12. Repositorio
+## 12. Pruebas de reconocimiento
+## 13. Repositorio
 Se acordó crear el [Repositorio](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos) del proyecto y organizarlo siguiendo GitFlow, con la siguiente estructura mínima de ramas:
 
 * main / releases para versiones liberables
 * develop para integración
 * feature/ para implementación de funcionalidades.
-## 13. APK Actualizado
+## 14. APK Actualizado
 A continuación, una versión funcional de la aplicación está disponible para descarga.
 
 [Descargar APK](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/tree/main/app/release/app-release.apk)
 
-## 14. Readme
+## 15. Readme
 [Ver Readme](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos#vinilos---aplicaciones-m%C3%B3viles-uniandes)
 
-## 15. Actas de reunión
+## 16. Actas de reunión
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
 
-## 16. Retrospectiva
+## 17. Retrospectiva
 ### Retrospectiva Sprint 2
 Se hizo retrospectiva por medio de la metodología estrella de mar [Estrella de mar](https://miro.com/welcomeonboard/Y0xjR3l6QVpYQ2RXQW9RWnV3N1VxTlJRTVVlZEpORko4amRHSFRDUEFkQUJDUzFjTm5KajN4dFZEd2dUQk5XRTVlckJSUU9Lbm5Na3g0dmluaXVDdEhwVHBXNEJ0Sll5R3pQMEtSMjI3Uy9IY0NiZm1tMWs4QW5tSk9MUEF5YmpnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=409405721262)
 
