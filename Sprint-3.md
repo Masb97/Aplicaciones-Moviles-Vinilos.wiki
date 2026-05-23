@@ -200,6 +200,7 @@ A continuación, una versión funcional de la aplicación está disponible para 
 
 ## 16. Actas de reunión
 * [Acta reunión Sprint 3 - Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQCjbMA7YTG1T6FaqFofyTvDAU62Ev7RoZ5mzh1w_AZpTiY)
+* [Acta reunión Sprint 3 (Seguimiento) - Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/p_camargoj_uniandes_edu_co/IQAq42Wl-p3hTJ4vedwRAU6rASnAt81Ywek1sS36a47GlpM)
 
 ## 17. Retrospectiva
 ### Retrospectiva Sprint 2
