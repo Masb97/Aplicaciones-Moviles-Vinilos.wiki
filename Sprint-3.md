@@ -80,6 +80,41 @@ Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 j
 - **Usamos `app:tint` en lugar de `android:tint`**  
   Cambiamos `android:tint` por `app:tint` donde correspondía, cumpliendo la regla de AppCompat y evitando advertencias de compatibilidad en Lint.  
   **Archivos:** `fragment_create_album.xml`, `item_collector.xml`
+
+### Cambios de accesibilidad implementados
+
+- **Optimización de la actualización de favoritos en la lista de artistas**  
+  Se sustituyó la actualización completa del `RecyclerView` por una actualización puntual de los elementos cuyo estado de favorito cambió. Esto reduce redibujos innecesarios y mejora el rendimiento de la interfaz.  
+  Archivo: [ArtistAdapter.kt](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/java/com/movilesuniandes/vinilos/features/artists/view/ArtistAdapter.kt)
+
+- **Implementación de payloads en el adaptador**  
+  Se incorporó soporte para `onBindViewHolder(..., payloads)` con el fin de refrescar únicamente la parte visual asociada al estado de favorito, incluyendo ícono, color y descripción accesible cuando aplica.  
+  Archivo: [ArtistAdapter.kt](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/java/com/movilesuniandes/vinilos/features/artists/view/ArtistAdapter.kt)
+
+- **Eliminación de un fondo redundante para reducir overdraw**  
+  Se retiró un `background` innecesario en la pantalla de artistas, ya que el tema de la aplicación ya define el fondo visual. Con ello se reduce la sobrecarga de dibujo y se mejora la eficiencia de renderizado.  
+  Archivo: [fragment_artist_list.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/layout/fragment_artist_list.xml)
+
+- **Mejora del contraste y la jerarquía visual en pantallas de detalle**  
+  Se ajustaron colores, tamaños tipográficos y estilos de texto para fortalecer la legibilidad de títulos, descripciones y etiquetas, favoreciendo una lectura más clara y consistente.  
+  Archivo: [fragment_artist_detail.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/layout/fragment_artist_detail.xml)
+
+- **Inclusión de descripciones accesibles en imágenes y acciones relevantes**  
+  Se agregaron `contentDescription` y textos de apoyo para componentes visuales e interactivos, facilitando la navegación mediante lectores de pantalla.  
+  Archivo: [strings.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/values/strings.xml)
+
+- **Mejora del área táctil de controles interactivos**  
+  Se incrementó el tamaño mínimo de interacción en elementos clave, especialmente en favoritos y botones, para hacer la interfaz más cómoda y accesible al tacto.  
+  Archivo: [item_artist.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/layout/item_artist.xml)
+
+- **Uso de scrim para mejorar la legibilidad sobre fondos complejos**  
+  Se añadió un degradado de apoyo que evita que el texto se mezcle con imágenes o fondos visualmente cargados, mejorando la claridad del contenido.  
+  Archivo: [scrim_bottom.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/drawable/scrim_bottom.xml)
+
+- **Revisión de formularios y listas para mejorar consistencia semántica**  
+  Se ajustaron formularios, listas y tarjetas para reforzar el orden visual, la claridad de los campos y la coherencia semántica de los elementos en pantalla.  
+  Archivo: [fragment_create_album.xml](/home/masb97/ciclo_4/Móviles/Aplicaciones-Moviles-Vinilos/app/src/main/res/layout/fragment_create_album.xml)
+
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 
 Este resumen reúne los cambios implementados en el proyecto relacionados con memoria, prevención de ANRs, accesibilidad, uso de dispatchers y micro-optimizaciones atendidas a partir de Lint.
