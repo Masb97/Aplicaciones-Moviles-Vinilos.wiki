@@ -36,7 +36,7 @@ Si bien el resultado final fue satisfactorio, la acumulación de entregas en la 
 * [Detalle Arquitectónico por Historias de Usuario](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Arquitectura-de-soluci%C3%B3n#detalle-arquitect%C3%B3nico-por-historias-de-usuario-sprint-3)
 
 ## 6. Estrategia de pruebas
-Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 3. [Estrategia de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:w:/g/personal/m_solerb_uniandes_edu_co/IQDxk6e5f2ZJRLGqcFxI2T7oAS8E09cuqBEJlcbxOXyQ8ao?e=p8oW6A)
+Se propone la siguiente estrategia de pruebas para el desarrollo del sprint 3. [Estrategia de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQAWe8rG2iqETrHqaoNWqnv3AYe5sfIKHdG9msV1l5VpT7E?e=f3cd0a)
 ## 7. Artefactos de pruebas
 Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 junto con sus evidencias. [Artefactos de pruebas - Sprint 3](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQALkqaKzO3RQKGZsPkSbwHQAYbe7NRA5XwWoBuimPYSGhs?e=65nTe5)
 ## 8. Micro-optimizaciones realizadas
@@ -221,4 +221,3 @@ Durante el sprint identificamos que el orden de ejecución no fue el más adecua
 - Iniciar el sprint con la definición del diseño arquitectónico antes de comenzar la implementación, para asegurar que el desarrollo sea coherente con la arquitectura desde el inicio.
 - Validar con mayor anticipación los artefactos de entrega, URLs, evidencias y estrategia de pruebas, evitando cierres de sprint bajo presión.
 - Revisar el uso de dispatchers en llamadas de red y considerar microoptimizaciones que mejoren el desempeño general de la aplicación.
-### Retrospectiva Sprint 3
