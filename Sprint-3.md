@@ -188,7 +188,7 @@ En `ArtistAdapter` se usan `ListAdapter`, `DiffUtil` y payloads como `PAYLOAD_FA
 [Reporte antes de cambios](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgC7Gv5Y_IB5RoYr1Q98JKR3AY-VEz_a5mOTcxuPsqQdlHM?e=5t14qP)  
 [Reporte después de cambios-1](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgBEN5ElMtWkRJGytWwomzYeAZDUb-kFtzAw9osv0vhlzuY?e=RJzend)  
 [Reporte después de cambios-2](https://uniandes-my.sharepoint.com/:f:/g/personal/m_solerb_uniandes_edu_co/IgD8S0xSsLRvSbz6LfpXQaaZAZy5O1f_FZIZJqDUo1pPEtA?e=wjKIFm)
-
+[Cambios implementados](https://github.com/Masb97/Aplicaciones-Moviles-Vinilos/wiki/Sprint-3#cambios-de-accesibilidad-implementados)
 ## 12. Pruebas de reconocimiento
 ### Monkey testing en adb
 [Reporte](https://uniandes-my.sharepoint.com/:b:/g/personal/m_solerb_uniandes_edu_co/IQAJyBIkEGTbRqNp3jrJnYjgAd57LijvCU26RSqiZ9jT464?e=6t0JfQ)
