@@ -364,7 +364,7 @@ Esta sección detalla la arquitectura específica para las historias de usuario 
 #### 8.6.3 Diagrama de Clases
 <img width="935" height="632" alt="Diagrama de Clases HU06" src="https://github.com/user-attachments/assets/29c21733-68ef-470a-a3cd-df4ace3ff4a3" />
 
-## **8.7 HU07: Crear un álbum. **
+## **8.7 HU07: Crear un álbum.**
 
 #### 8.7.1 Diagrama de Componentes
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/205f2f3c-ec37-4079-bdb1-25f751f19bb7" />
@@ -378,7 +378,13 @@ Esta sección detalla la arquitectura específica para las historias de usuario 
 ## **8.8 HU10: Agregar artistas favoritos.**
 
 #### 8.8.1 Diagrama de Componentes
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/52e46acb-3234-4e36-9d3b-48d3be00e5f8" />
+
 
 #### 8.8.2 Diagrama de Paquetes
+<img width="900" height="770" alt="image" src="https://github.com/user-attachments/assets/3bd6f178-75e3-48de-8ad7-99eba249b54f" />
+
 
 #### 8.8.3 Diagrama de Clases
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/12972ef6-b2fe-467b-8814-4c5c080e824e" />
+
