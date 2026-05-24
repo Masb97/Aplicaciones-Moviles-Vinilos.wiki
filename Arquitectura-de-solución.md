@@ -381,7 +381,7 @@ Esta sección detalla la arquitectura específica para las historias de usuario 
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/52e46acb-3234-4e36-9d3b-48d3be00e5f8" />
 
 #### 8.8.2 Diagrama de Paquetes
-<img width="900" height="770" alt="image" src="https://github.com/user-attachments/assets/c093da0e-7995-4d4e-901e-be6d6947bf24" />
+<img width="900" height="650" alt="image" src="https://github.com/user-attachments/assets/c093da0e-7995-4d4e-901e-be6d6947bf24" />
 
 #### 8.8.3 Diagrama de Clases
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/12972ef6-b2fe-467b-8814-4c5c080e824e" />
