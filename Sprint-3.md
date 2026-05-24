@@ -117,33 +117,41 @@ Se tienen los siguientes artefactos de pruebas para el desarrollo del sprint 3 j
 
 ## 9. Prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad
 
-Este resumen reúne los cambios implementados en el proyecto relacionados con memoria, prevención de ANRs, accesibilidad, uso de dispatchers y micro-optimizaciones atendidas a partir de Lint.
+Este resumen reúne los cambios implementados en el proyecto relacionados con memoria, prevención de ANRs, accesibilidad, uso de dispatchers, uso de DTOs y micro-optimizaciones atendidas a partir de Lint.
 
-## Coroutines y Dispatchers
+### Coroutines y Dispatchers
 
 Se usa `viewModelScope` en `AlbumCreateViewModel` para manejar las operaciones iniciadas desde el ViewModel, manteniendo la lógica asíncrona asociada a su ciclo de vida.
 
 Además, el acceso a red y disco se ejecuta con `withContext(Dispatchers.IO)` en el repositorio de álbumes, evitando que este trabajo se realice directamente en el hilo principal.
 
-## Validación de UI y manejo de errores
+### Uso de DTOs
+
+Se incorporó el uso de DTOs para separar los modelos usados en la comunicación con la API de los modelos utilizados internamente por la aplicación.
+
+Esto permite mantener una capa de transformación más clara entre los datos recibidos desde red y las entidades que consume la UI, reduciendo el acoplamiento entre la estructura de la API y la lógica de presentación.
+
+El uso de DTOs también ayuda a controlar mejor qué información se transporta entre capas, evitando exponer datos innecesarios y facilitando futuras modificaciones en los contratos de red sin afectar directamente la interfaz.
+
+### Validación de UI y manejo de errores
 
 En el formulario de creación de álbum se implementó validación por campo usando `TextInputLayout.error`, lo que permite mostrar errores directamente sobre el campo correspondiente.
 
 La validación principal se realiza desde `AlbumCreateViewModel`, donde se procesan reglas ligeras y se retorna un `ValidationError` para que la UI lo represente sin mezclar responsabilidades.
 
-## Memoria y gestión de recursos
+### Memoria y gestión de recursos
 
 Para las listas se usa `ListAdapter` junto con `DiffUtil`, reduciendo actualizaciones innecesarias en el `RecyclerView` y minimizando rebinds.
 
 También se usa Coil para la carga de imágenes, aprovechando placeholders, manejo de error, crossfade, redimensionado y caché provistos por la librería.
 
-## Accesibilidad
+### Accesibilidad
 
 Se agregaron y ajustaron `contentDescription` y descripciones de acciones, por ejemplo en el toggle de favoritos y en imágenes relevantes del formulario.
 
 También se atendieron advertencias de accesibilidad reportadas por Lint, especialmente relacionadas con imágenes o elementos visuales sin descripción.
 
-## Estabilidad en pruebas
+### Estabilidad en pruebas
 
 Se añadieron helpers de Espresso como `waitForView()` para esperar vistas y reducir condiciones de carrera en pruebas E2E.
 
@@ -153,7 +161,7 @@ Para evitar dependencias frágiles por reflection, se agregaron helpers público
 
 Además, algunas pruebas limpian inputs y cierran el teclado antes de ejecutar acciones críticas, reduciendo flakiness en escenarios de formulario.
 
-## Micro-optimizaciones y limpieza detectada por Lint
+### Micro-optimizaciones y limpieza detectada por Lint
 
 Se aplicaron correcciones relacionadas con accesibilidad, recursos e imports detectadas por Lint.
 
